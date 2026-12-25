@@ -1,22 +1,19 @@
+import pytest
 from analysis import *
 
-
-def test_trace():
-    d = simulate()
-    r = audit(d)
-    assert len(d) == len(r) and r.source_row.is_unique
-    assert r.duplicate_key.sum() == 12
-    assert r.flagged.sum() == 25
+x = pd.read_csv("data.csv")
+r = pd.read_csv("results.csv")
 
 
-def test_overlap():
-    d = simulate()
-    d.loc[0, ["reading", "unit", "collected"]] = [-1, "?", "bad"]
-    row = audit(d).iloc[0]
-    assert row.flagged == 1 and row.negative + row.bad_unit + row.bad_date == 3
-    assert pd.isna(row.ng_per_ml)
+def test_0():
+    assert set(audit(x).query("review==1").Subject) == {1, 7, 10}
 
 
-def test_units():
-    r = audit(simulate())
-    assert (r.query("unit=='µg/L' and flagged==0").eval("reading==ng_per_ml")).all()
+def test_1():
+    assert audit(pd.concat([x, x.iloc[:1]])).repeated_key.sum() == 2
+
+
+def test_2():
+    z = x.copy()
+    z.loc[1, "conc"] = np.nan
+    assert audit(z).incomplete.sum() == 1

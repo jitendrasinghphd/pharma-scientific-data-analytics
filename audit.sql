@@ -1,12 +1,9 @@
-WITH checks AS (
- SELECT rowid AS source_row, *,
-   COUNT(*) OVER (PARTITION BY site, sample) > 1 AS duplicate_key,
-   reading IS NULL AS missing_value,
-   COALESCE(reading < 0, 0) AS negative,
-   COALESCE(unit NOT IN ('ng/mL','µg/L'), 1) AS bad_unit,
-   COALESCE(date(collected, '+0 days') != collected, 1) AS bad_date
+WITH audit AS (
+ SELECT *, COUNT(*) OVER(PARTITION BY Subject,Time)>1 AS repeated_key,
+ (Time=0 AND conc>0) AS check_baseline,
+ (conc<0 OR Time<0 OR Dose<=0 OR Wt<=0) AS invalid_range,
+ (Subject IS NULL OR Time IS NULL OR conc IS NULL OR Dose IS NULL OR Wt IS NULL) AS incomplete
  FROM raw
 )
-SELECT *, MAX(duplicate_key,missing_value,negative,bad_unit,bad_date) AS flagged,
- CASE WHEN bad_unit=0 AND negative=0 THEN reading END AS ng_per_ml
-FROM checks ORDER BY source_row;
+SELECT *,max(coalesce(check_baseline,0),repeated_key,coalesce(invalid_range,0),incomplete) AS review
+FROM audit ORDER BY Subject,Time

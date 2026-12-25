@@ -1,26 +1,28 @@
-# Pharmaceutical data quality
+# Theophylline data quality audit
 
-**Which incoming sample records need a second look?**
+**Which baseline records deserve a second look?**
 
-**25 of 246 records** require review. Site B contributes 14 flagged records. Review its duplicate identifiers first and keep both occurrences until their provenance is clear.
+**Three of 132 records** had positive concentrations at time zero. Subject 1 had the largest baseline at 0.74 mg/L. Preserve the values and check sampling times and prior exposure before considering any correction.
 
-![Which incoming sample records need a second look? Synthetic demonstration.](figure.png)
+![Which baseline records deserve a second look?](figure.png)
 
-**Interactive view** · Download [dashboard.html](dashboard.html) and open it locally. It contains the simulated results and works offline. Regenerating the CSV does not update this snapshot.
+[Notebook](walkthrough.ipynb) · [Analysis](analysis.py) · [Tests](test_analysis.py) · [Input](data.csv) · [Results](results.csv) · [Offline dashboard](dashboard.html)
 
-## Approach
+## Study Data
 
-Load a simulated delivery into SQLite, apply the rules in [audit.sql](audit.sql), then return one row per source record. Check duplicate keys, missing readings, negative values, unknown units and malformed dates. Treat ng/mL and µg/L as numerically equivalent.
+[R datasets / Theoph](https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Theoph.html) via [Rdatasets](https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/datasets/Theoph.csv). The rownames column is the export index. Twelve subjects, oral dose in mg/kg, weight in kg, time in hours and concentration in mg/L.
 
-[Executed notebook](walkthrough.ipynb) · [Analysis code](analysis.py) · [Tests](test_analysis.py) · [Input](data.csv) · [Output](results.csv)
+## Method
 
-## Data and assumptions
+Run [four SQLite checks](audit.sql) on the source table. Flag incomplete records, implausible ranges, repeated subject–time pairs and positive baseline concentrations. Retain original row numbers for review.
 
-Seed 618. Site, sample, reading, unit and collected date describe simulated transfers. Repeated rows and malformed fields are deliberate. source_row counts from 1 excluding the header. ng_per_ml records a unit-compatible value. Check flagged before analysis.
+## Interpretation
 
-## Reproduce the example
+The positive baseline rule is an exploratory review criterion. These records alone cannot establish an error or its cause.
 
-Use Python 3.12 in a virtual environment. Run these commands from the repository root. The script regenerates the example from its source and overwrites the two CSV files and chart.
+## Reproduce the analysis
+
+Use Python 3.12 in a virtual environment from the repository root. The included data are sufficient to regenerate results.csv and figure.png.
 
 ```bash
 python -m pip install -r requirements.txt
@@ -28,12 +30,8 @@ python analysis.py
 python -m pytest -q test_analysis.py
 ```
 
-The notebook uses the same functions. Open it with a Jupyter client using that environment. Small numerical differences can occur across platforms.
-
-## Interpretation limits
-
-This case assumes one measurement per site and sample. A production workflow would include visit and analyte identifiers and validate units against the assay specification. A flag is a review request, not evidence of misconduct.
+Download dashboard.html and open locally to filter the included snapshot. The executed notebook uses the same analysis. Small numerical differences can occur across platforms.
 
 ---
 
-[Jitendra Singh, PhD, MBA](https://github.com/jitendrasinghphd) · AI-assisted portfolio example using synthetic data. No employer, patient or proprietary records.
+[Jitendra Singh, PhD, MBA](https://github.com/jitendrasinghphd) · AI-assisted portfolio analysis of published material.
