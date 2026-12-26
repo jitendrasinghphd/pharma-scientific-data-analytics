@@ -1,4 +1,14 @@
-# Theophylline data quality audit
+# Theophylline pharmacokinetics | Model validation and data quality
+
+**Does the best model change when predicting concentrations for a new participant?**
+
+Yes. With randomly split samples, an ensemble using time, weight and dose had the lowest mean absolute error. Holding out one participant at a time favored a simpler time spline (1.154 vs. 1.234 mg/L). The ensemble still did better for seven of twelve people. Two large misses explain the reversal.
+
+![Model comparison and participant-level errors](validation.png)
+
+[Model evaluation and scientific review](VALIDATION.md) · [Executed notebook](validation.ipynb) · [Python](evaluate_pk.py) · [Tests](test_pk.py)
+
+## Theophylline data quality audit
 
 **Which baseline records deserve a second look?**
 
