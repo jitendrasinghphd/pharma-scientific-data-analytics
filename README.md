@@ -44,4 +44,4 @@ Download dashboard.html and open locally to filter the included snapshot. The ex
 
 ---
 
-[Jitendra Singh, PhD, MBA](https://github.com/jitendrasinghphd) · AI-assisted portfolio analysis of published material.
+[Jitendra Singh, PhD, MBA](https://github.com/jitendrasinghphd) · Portfolio analysis of published material.
