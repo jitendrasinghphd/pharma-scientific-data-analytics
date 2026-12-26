@@ -1,0 +1,1057 @@
+rownames,Subject,Wt,Dose,Time,conc,model,fold,prediction,seen,split,error
+1,1,79.6,4.02,0,0.74,Mean,1,4.826033058,False,New participant,4.086033058
+2,1,79.6,4.02,0.25,2.84,Mean,1,4.826033058,False,New participant,1.986033058
+3,1,79.6,4.02,0.57,6.57,Mean,1,4.826033058,False,New participant,-1.743966942
+4,1,79.6,4.02,1.12,10.5,Mean,1,4.826033058,False,New participant,-5.673966942
+5,1,79.6,4.02,2.02,9.66,Mean,1,4.826033058,False,New participant,-4.833966942
+6,1,79.6,4.02,3.82,8.58,Mean,1,4.826033058,False,New participant,-3.753966942
+7,1,79.6,4.02,5.1,8.36,Mean,1,4.826033058,False,New participant,-3.533966942
+8,1,79.6,4.02,7.03,7.47,Mean,1,4.826033058,False,New participant,-2.643966942
+9,1,79.6,4.02,9.05,6.89,Mean,1,4.826033058,False,New participant,-2.063966942
+10,1,79.6,4.02,12.12,5.94,Mean,1,4.826033058,False,New participant,-1.113966942
+11,1,79.6,4.02,24.37,3.28,Mean,1,4.826033058,False,New participant,1.546033058
+1,1,79.6,4.02,0,0.74,Time spline,1,0.04062917764,False,New participant,-0.6993708224
+2,1,79.6,4.02,0.25,2.84,Time spline,1,2.692043736,False,New participant,-0.1479562643
+3,1,79.6,4.02,0.57,6.57,Time spline,1,5.368244156,False,New participant,-1.201755844
+4,1,79.6,4.02,1.12,10.5,Time spline,1,7.72444016,False,New participant,-2.77555984
+5,1,79.6,4.02,2.02,9.66,Time spline,1,7.989500521,False,New participant,-1.670499479
+6,1,79.6,4.02,3.82,8.58,Time spline,1,7.063240391,False,New participant,-1.516759609
+7,1,79.6,4.02,5.1,8.36,Time spline,1,6.520892392,False,New participant,-1.839107608
+8,1,79.6,4.02,7.03,7.47,Time spline,1,5.700906109,False,New participant,-1.769093891
+9,1,79.6,4.02,9.05,6.89,Time spline,1,4.852361095,False,New participant,-2.037638905
+10,1,79.6,4.02,12.12,5.94,Time spline,1,3.675860531,False,New participant,-2.264139469
+11,1,79.6,4.02,24.37,3.28,Time spline,1,1.253044861,False,New participant,-2.026955139
+1,1,79.6,4.02,0,0.74,Trees (time),1,0.4169283482,False,New participant,-0.3230716518
+2,1,79.6,4.02,0.25,2.84,Trees (time),1,2.762230296,False,New participant,-0.07776970375
+3,1,79.6,4.02,0.57,6.57,Trees (time),1,5.137294926,False,New participant,-1.432705074
+4,1,79.6,4.02,1.12,10.5,Trees (time),1,7.346174354,False,New participant,-3.153825646
+5,1,79.6,4.02,2.02,9.66,Trees (time),1,7.560556924,False,New participant,-2.099443076
+6,1,79.6,4.02,3.82,8.58,Trees (time),1,6.718184743,False,New participant,-1.861815257
+7,1,79.6,4.02,5.1,8.36,Trees (time),1,7.077695286,False,New participant,-1.282304714
+8,1,79.6,4.02,7.03,7.47,Trees (time),1,5.30131923,False,New participant,-2.16868077
+9,1,79.6,4.02,9.05,6.89,Trees (time),1,4.906957673,False,New participant,-1.983042327
+10,1,79.6,4.02,12.12,5.94,Trees (time),1,3.633842812,False,New participant,-2.306157188
+11,1,79.6,4.02,24.37,3.28,Trees (time),1,1.281946525,False,New participant,-1.998053475
+1,1,79.6,4.02,0,0.74,Trees (all),1,0.5359998004,False,New participant,-0.2040001996
+2,1,79.6,4.02,0.25,2.84,Trees (all),1,2.848423603,False,New participant,0.008423602694
+3,1,79.6,4.02,0.57,6.57,Trees (all),1,4.676565928,False,New participant,-1.893434072
+4,1,79.6,4.02,1.12,10.5,Trees (all),1,6.274187419,False,New participant,-4.225812581
+5,1,79.6,4.02,2.02,9.66,Trees (all),1,6.239228595,False,New participant,-3.420771405
+6,1,79.6,4.02,3.82,8.58,Trees (all),1,5.389903148,False,New participant,-3.190096852
+7,1,79.6,4.02,5.1,8.36,Trees (all),1,5.313060825,False,New participant,-3.046939175
+8,1,79.6,4.02,7.03,7.47,Trees (all),1,4.471112222,False,New participant,-2.998887778
+9,1,79.6,4.02,9.05,6.89,Trees (all),1,4.08005708,False,New participant,-2.80994292
+10,1,79.6,4.02,12.12,5.94,Trees (all),1,3.149200952,False,New participant,-2.790799048
+11,1,79.6,4.02,24.37,3.28,Trees (all),1,1.073752472,False,New participant,-2.206247528
+12,2,72.4,4.4,0,0,Mean,2,4.972892562,False,New participant,4.972892562
+13,2,72.4,4.4,0.27,1.72,Mean,2,4.972892562,False,New participant,3.252892562
+14,2,72.4,4.4,0.52,7.91,Mean,2,4.972892562,False,New participant,-2.937107438
+15,2,72.4,4.4,1,8.31,Mean,2,4.972892562,False,New participant,-3.337107438
+16,2,72.4,4.4,1.92,8.33,Mean,2,4.972892562,False,New participant,-3.357107438
+17,2,72.4,4.4,3.5,6.85,Mean,2,4.972892562,False,New participant,-1.877107438
+18,2,72.4,4.4,5.02,6.08,Mean,2,4.972892562,False,New participant,-1.107107438
+19,2,72.4,4.4,7.03,5.4,Mean,2,4.972892562,False,New participant,-0.427107438
+20,2,72.4,4.4,9,4.55,Mean,2,4.972892562,False,New participant,0.422892562
+21,2,72.4,4.4,12,3.01,Mean,2,4.972892562,False,New participant,1.962892562
+22,2,72.4,4.4,24.3,0.9,Mean,2,4.972892562,False,New participant,4.072892562
+12,2,72.4,4.4,0,0,Time spline,2,0.119912731,False,New participant,0.119912731
+13,2,72.4,4.4,0.27,1.72,Time spline,2,2.877486447,False,New participant,1.157486447
+14,2,72.4,4.4,0.52,7.91,Time spline,2,5.032946454,False,New participant,-2.877053546
+15,2,72.4,4.4,1,8.31,Time spline,2,7.489959978,False,New participant,-0.8200400218
+16,2,72.4,4.4,1.92,8.33,Time spline,2,8.192200984,False,New participant,-0.1377990161
+17,2,72.4,4.4,3.5,6.85,Time spline,2,7.391528518,False,New participant,0.5415285184
+18,2,72.4,4.4,5.02,6.08,Time spline,2,6.744788228,False,New participant,0.6647882281
+19,2,72.4,4.4,7.03,5.4,Time spline,2,5.907310868,False,New participant,0.5073108679
+20,2,72.4,4.4,9,4.55,Time spline,2,5.101253417,False,New participant,0.5512534174
+21,2,72.4,4.4,12,3.01,Time spline,2,3.969021666,False,New participant,0.9590216656
+22,2,72.4,4.4,24.3,0.9,Time spline,2,1.473502773,False,New participant,0.5735027728
+12,2,72.4,4.4,0,0,Trees (time),2,0.4872434771,False,New participant,0.4872434771
+13,2,72.4,4.4,0.27,1.72,Trees (time),2,3.079734818,False,New participant,1.359734818
+14,2,72.4,4.4,0.52,7.91,Trees (time),2,4.616190587,False,New participant,-3.293809413
+15,2,72.4,4.4,1,8.31,Trees (time),2,8.373698311,False,New participant,0.06369831107
+16,2,72.4,4.4,1.92,8.33,Trees (time),2,7.748969551,False,New participant,-0.5810304491
+17,2,72.4,4.4,3.5,6.85,Trees (time),2,7.607659324,False,New participant,0.7576593238
+18,2,72.4,4.4,5.02,6.08,Trees (time),2,6.521169645,False,New participant,0.4411696452
+19,2,72.4,4.4,7.03,5.4,Trees (time),2,5.838850995,False,New participant,0.4388509953
+20,2,72.4,4.4,9,4.55,Trees (time),2,5.063331702,False,New participant,0.5133317024
+21,2,72.4,4.4,12,3.01,Trees (time),2,4.028829424,False,New participant,1.018829424
+22,2,72.4,4.4,24.3,0.9,Trees (time),2,1.602225471,False,New participant,0.7022254705
+12,2,72.4,4.4,0,0,Trees (all),2,0.1049850337,False,New participant,0.1049850337
+13,2,72.4,4.4,0.27,1.72,Trees (all),2,3.160534762,False,New participant,1.440534762
+14,2,72.4,4.4,0.52,7.91,Trees (all),2,4.376273119,False,New participant,-3.533726881
+15,2,72.4,4.4,1,8.31,Trees (all),2,8.080377698,False,New participant,-0.2296223016
+16,2,72.4,4.4,1.92,8.33,Trees (all),2,8.022409365,False,New participant,-0.3075906349
+17,2,72.4,4.4,3.5,6.85,Trees (all),2,7.176448439,False,New participant,0.3264484392
+18,2,72.4,4.4,5.02,6.08,Trees (all),2,6.336443968,False,New participant,0.2564439683
+19,2,72.4,4.4,7.03,5.4,Trees (all),2,5.611740375,False,New participant,0.2117403752
+20,2,72.4,4.4,9,4.55,Trees (all),2,5.053318146,False,New participant,0.5033181457
+21,2,72.4,4.4,12,3.01,Trees (all),2,3.806884024,False,New participant,0.7968840236
+22,2,72.4,4.4,24.3,0.9,Trees (all),2,1.40938759,False,New participant,0.5093875902
+23,3,70.5,4.53,0,0,Mean,3,4.949008264,False,New participant,4.949008264
+24,3,70.5,4.53,0.27,4.4,Mean,3,4.949008264,False,New participant,0.5490082645
+25,3,70.5,4.53,0.58,6.9,Mean,3,4.949008264,False,New participant,-1.950991736
+26,3,70.5,4.53,1.02,8.2,Mean,3,4.949008264,False,New participant,-3.250991736
+27,3,70.5,4.53,2.02,7.8,Mean,3,4.949008264,False,New participant,-2.850991736
+28,3,70.5,4.53,3.62,7.5,Mean,3,4.949008264,False,New participant,-2.550991736
+29,3,70.5,4.53,5.08,6.2,Mean,3,4.949008264,False,New participant,-1.250991736
+30,3,70.5,4.53,7.07,5.3,Mean,3,4.949008264,False,New participant,-0.3509917355
+31,3,70.5,4.53,9,4.9,Mean,3,4.949008264,False,New participant,0.04900826446
+32,3,70.5,4.53,12.15,3.7,Mean,3,4.949008264,False,New participant,1.249008264
+33,3,70.5,4.53,24.17,1.05,Mean,3,4.949008264,False,New participant,3.899008264
+23,3,70.5,4.53,0,0,Time spline,3,0.1067182375,False,New participant,0.1067182375
+24,3,70.5,4.53,0.27,4.4,Time spline,3,2.742015086,False,New participant,-1.657984914
+25,3,70.5,4.53,0.58,6.9,Time spline,3,5.449559403,False,New participant,-1.450440597
+26,3,70.5,4.53,1.02,8.2,Time spline,3,7.63868903,False,New participant,-0.5613109696
+27,3,70.5,4.53,2.02,7.8,Time spline,3,8.147414058,False,New participant,0.3474140576
+28,3,70.5,4.53,3.62,7.5,Time spline,3,7.281605362,False,New participant,-0.2183946377
+29,3,70.5,4.53,5.08,6.2,Time spline,3,6.70964196,False,New participant,0.5096419602
+30,3,70.5,4.53,7.07,5.3,Time spline,3,5.892694212,False,New participant,0.5926942119
+31,3,70.5,4.53,9,4.9,Time spline,3,5.072034515,False,New participant,0.1720345153
+32,3,70.5,4.53,12.15,3.7,Time spline,3,3.851088055,False,New participant,0.151088055
+33,3,70.5,4.53,24.17,1.05,Time spline,3,1.461091598,False,New participant,0.4110915976
+23,3,70.5,4.53,0,0,Trees (time),3,0.5164409992,False,New participant,0.5164409992
+24,3,70.5,4.53,0.27,4.4,Trees (time),3,2.203455169,False,New participant,-2.196544831
+25,3,70.5,4.53,0.58,6.9,Trees (time),3,5.022186307,False,New participant,-1.877813693
+26,3,70.5,4.53,1.02,8.2,Trees (time),3,6.805230463,False,New participant,-1.394769537
+27,3,70.5,4.53,2.02,7.8,Trees (time),3,7.721665273,False,New participant,-0.07833472728
+28,3,70.5,4.53,3.62,7.5,Trees (time),3,7.25207512,False,New participant,-0.2479248799
+29,3,70.5,4.53,5.08,6.2,Trees (time),3,7.593027549,False,New participant,1.393027549
+30,3,70.5,4.53,7.07,5.3,Trees (time),3,6.416927156,False,New participant,1.116927156
+31,3,70.5,4.53,9,4.9,Trees (time),3,5.017449205,False,New participant,0.117449205
+32,3,70.5,4.53,12.15,3.7,Trees (time),3,4.0902431,False,New participant,0.3902431001
+33,3,70.5,4.53,24.17,1.05,Trees (time),3,1.387949265,False,New participant,0.3379492649
+23,3,70.5,4.53,0,0,Trees (all),3,0.1155585185,False,New participant,0.1155585185
+24,3,70.5,4.53,0.27,4.4,Trees (all),3,2.19059246,False,New participant,-2.20940754
+25,3,70.5,4.53,0.58,6.9,Trees (all),3,4.948307516,False,New participant,-1.951692484
+26,3,70.5,4.53,1.02,8.2,Trees (all),3,7.252432116,False,New participant,-0.9475678836
+27,3,70.5,4.53,2.02,7.8,Trees (all),3,7.597118283,False,New participant,-0.2028817172
+28,3,70.5,4.53,3.62,7.5,Trees (all),3,6.74972254,False,New participant,-0.7502774603
+29,3,70.5,4.53,5.08,6.2,Trees (all),3,6.437620524,False,New participant,0.2376205243
+30,3,70.5,4.53,7.07,5.3,Trees (all),3,5.245912569,False,New participant,-0.05408743146
+31,3,70.5,4.53,9,4.9,Trees (all),3,4.691164192,False,New participant,-0.2088358081
+32,3,70.5,4.53,12.15,3.7,Trees (all),3,3.390385325,False,New participant,-0.3096146753
+33,3,70.5,4.53,24.17,1.05,Trees (all),3,1.171085423,False,New participant,0.1210854233
+34,4,72.7,4.4,0,0,Mean,4,4.96231405,False,New participant,4.96231405
+35,4,72.7,4.4,0.35,1.89,Mean,4,4.96231405,False,New participant,3.07231405
+36,4,72.7,4.4,0.6,4.6,Mean,4,4.96231405,False,New participant,0.3623140496
+37,4,72.7,4.4,1.07,8.6,Mean,4,4.96231405,False,New participant,-3.63768595
+38,4,72.7,4.4,2.13,8.38,Mean,4,4.96231405,False,New participant,-3.41768595
+39,4,72.7,4.4,3.5,7.54,Mean,4,4.96231405,False,New participant,-2.57768595
+40,4,72.7,4.4,5.02,6.88,Mean,4,4.96231405,False,New participant,-1.91768595
+41,4,72.7,4.4,7.02,5.78,Mean,4,4.96231405,False,New participant,-0.8176859504
+42,4,72.7,4.4,9.02,5.33,Mean,4,4.96231405,False,New participant,-0.3676859504
+43,4,72.7,4.4,11.98,4.19,Mean,4,4.96231405,False,New participant,0.7723140496
+44,4,72.7,4.4,24.65,1.15,Mean,4,4.96231405,False,New participant,3.81231405
+34,4,72.7,4.4,0,0,Time spline,4,0.0999293726,False,New participant,0.0999293726
+35,4,72.7,4.4,0.35,1.89,Time spline,4,3.796992634,False,New participant,1.906992634
+36,4,72.7,4.4,0.6,4.6,Time spline,4,5.755639496,False,New participant,1.155639496
+37,4,72.7,4.4,1.07,8.6,Time spline,4,7.79772374,False,New participant,-0.8022762602
+38,4,72.7,4.4,2.13,8.38,Time spline,4,8.034241135,False,New participant,-0.3457588651
+39,4,72.7,4.4,3.5,7.54,Time spline,4,7.296861353,False,New participant,-0.2431386473
+40,4,72.7,4.4,5.02,6.88,Time spline,4,6.692267539,False,New participant,-0.1877324614
+41,4,72.7,4.4,7.02,5.78,Time spline,4,5.872950207,False,New participant,0.09295020675
+42,4,72.7,4.4,9.02,5.33,Time spline,4,5.023504307,False,New participant,-0.3064956929
+43,4,72.7,4.4,11.98,4.19,Time spline,4,3.870949507,False,New participant,-0.3190504932
+44,4,72.7,4.4,24.65,1.15,Time spline,4,1.453740131,False,New participant,0.3037401313
+34,4,72.7,4.4,0,0,Trees (time),4,0.5347905512,False,New participant,0.5347905512
+35,4,72.7,4.4,0.35,1.89,Trees (time),4,3.857988012,False,New participant,1.967988012
+36,4,72.7,4.4,0.6,4.6,Trees (time),4,5.639192446,False,New participant,1.039192446
+37,4,72.7,4.4,1.07,8.6,Trees (time),4,7.630750579,False,New participant,-0.9692494206
+38,4,72.7,4.4,2.13,8.38,Trees (time),4,7.619546142,False,New participant,-0.7604538581
+39,4,72.7,4.4,3.5,7.54,Trees (time),4,7.54323567,False,New participant,0.003235669812
+40,4,72.7,4.4,5.02,6.88,Trees (time),4,6.363716617,False,New participant,-0.5162833835
+41,4,72.7,4.4,7.02,5.78,Trees (time),4,5.783766903,False,New participant,0.003766903181
+42,4,72.7,4.4,9.02,5.33,Trees (time),4,5.033317016,False,New participant,-0.2966829839
+43,4,72.7,4.4,11.98,4.19,Trees (time),4,3.826390002,False,New participant,-0.3636099976
+44,4,72.7,4.4,24.65,1.15,Trees (time),4,1.729063208,False,New participant,0.5790632083
+34,4,72.7,4.4,0,0,Trees (all),4,0.131968367,False,New participant,0.131968367
+35,4,72.7,4.4,0.35,1.89,Trees (all),4,3.923558557,False,New participant,2.033558557
+36,4,72.7,4.4,0.6,4.6,Trees (all),4,6.297057222,False,New participant,1.697057222
+37,4,72.7,4.4,1.07,8.6,Trees (all),4,8.080247037,False,New participant,-0.519752963
+38,4,72.7,4.4,2.13,8.38,Trees (all),4,7.876861999,False,New participant,-0.5031380014
+39,4,72.7,4.4,3.5,7.54,Trees (all),4,6.931175556,False,New participant,-0.6088244444
+40,4,72.7,4.4,5.02,6.88,Trees (all),4,5.948901296,False,New participant,-0.9310987037
+41,4,72.7,4.4,7.02,5.78,Trees (all),4,5.342505152,False,New participant,-0.4374948485
+42,4,72.7,4.4,9.02,5.33,Trees (all),4,4.722934413,False,New participant,-0.6070655868
+43,4,72.7,4.4,11.98,4.19,Trees (all),4,3.396972202,False,New participant,-0.7930277982
+44,4,72.7,4.4,24.65,1.15,Trees (all),4,1.425973701,False,New participant,0.2759737013
+45,5,54.6,5.86,0,0,Mean,5,4.885702479,False,New participant,4.885702479
+46,5,54.6,5.86,0.3,2.02,Mean,5,4.885702479,False,New participant,2.865702479
+47,5,54.6,5.86,0.52,5.63,Mean,5,4.885702479,False,New participant,-0.7442975207
+48,5,54.6,5.86,1,11.4,Mean,5,4.885702479,False,New participant,-6.514297521
+49,5,54.6,5.86,2.02,9.33,Mean,5,4.885702479,False,New participant,-4.444297521
+50,5,54.6,5.86,3.5,8.74,Mean,5,4.885702479,False,New participant,-3.854297521
+51,5,54.6,5.86,5.02,7.56,Mean,5,4.885702479,False,New participant,-2.674297521
+52,5,54.6,5.86,7.02,7.09,Mean,5,4.885702479,False,New participant,-2.204297521
+53,5,54.6,5.86,9.1,5.9,Mean,5,4.885702479,False,New participant,-1.014297521
+54,5,54.6,5.86,12,4.37,Mean,5,4.885702479,False,New participant,0.5157024793
+55,5,54.6,5.86,24.35,1.57,Mean,5,4.885702479,False,New participant,3.315702479
+45,5,54.6,5.86,0,0,Time spline,5,0.1074283615,False,New participant,0.1074283615
+46,5,54.6,5.86,0.3,2.02,Time spline,5,3.268406717,False,New participant,1.248406717
+47,5,54.6,5.86,0.52,5.63,Time spline,5,5.049997367,False,New participant,-0.5800026326
+48,5,54.6,5.86,1,11.4,Time spline,5,7.366008983,False,New participant,-4.033991017
+49,5,54.6,5.86,2.02,9.33,Time spline,5,7.976432916,False,New participant,-1.353567084
+50,5,54.6,5.86,3.5,8.74,Time spline,5,7.251065237,False,New participant,-1.488934763
+51,5,54.6,5.86,5.02,7.56,Time spline,5,6.599227746,False,New participant,-0.9607722543
+52,5,54.6,5.86,7.02,7.09,Time spline,5,5.766105199,False,New participant,-1.323894801
+53,5,54.6,5.86,9.1,5.9,Time spline,5,4.926547943,False,New participant,-0.973452057
+54,5,54.6,5.86,12,4.37,Time spline,5,3.851502862,False,New participant,-0.5184971376
+55,5,54.6,5.86,24.35,1.57,Time spline,5,1.41156497,False,New participant,-0.1584350304
+45,5,54.6,5.86,0,0,Trees (time),5,0.4977107448,False,New participant,0.4977107448
+46,5,54.6,5.86,0.3,2.02,Trees (time),5,3.675134563,False,New participant,1.655134563
+47,5,54.6,5.86,0.52,5.63,Trees (time),5,5.114858319,False,New participant,-0.5151416808
+48,5,54.6,5.86,1,11.4,Trees (time),5,7.535453153,False,New participant,-3.864546847
+49,5,54.6,5.86,2.02,9.33,Trees (time),5,7.572373533,False,New participant,-1.757626467
+50,5,54.6,5.86,3.5,8.74,Trees (time),5,7.296895502,False,New participant,-1.443104498
+51,5,54.6,5.86,5.02,7.56,Trees (time),5,6.252414226,False,New participant,-1.307585774
+52,5,54.6,5.86,7.02,7.09,Trees (time),5,5.588700718,False,New participant,-1.501299282
+53,5,54.6,5.86,9.1,5.9,Trees (time),5,5.088095871,False,New participant,-0.8119041288
+54,5,54.6,5.86,12,4.37,Trees (time),5,3.831083325,False,New participant,-0.5389166752
+55,5,54.6,5.86,24.35,1.57,Trees (time),5,1.545466712,False,New participant,-0.02453328812
+45,5,54.6,5.86,0,0,Trees (all),5,0.85732367,False,New participant,0.85732367
+46,5,54.6,5.86,0.3,2.02,Trees (all),5,2.8537081,False,New participant,0.8337081
+47,5,54.6,5.86,0.52,5.63,Trees (all),5,4.427423064,False,New participant,-1.202576936
+48,5,54.6,5.86,1,11.4,Trees (all),5,6.676829909,False,New participant,-4.723170091
+49,5,54.6,5.86,2.02,9.33,Trees (all),5,8.232214764,False,New participant,-1.097785236
+50,5,54.6,5.86,3.5,8.74,Trees (all),5,9.374436936,False,New participant,0.634436936
+51,5,54.6,5.86,5.02,7.56,Trees (all),5,8.366242492,False,New participant,0.8062424916
+52,5,54.6,5.86,7.02,7.09,Trees (all),5,7.333663704,False,New participant,0.2436637037
+53,5,54.6,5.86,9.1,5.9,Trees (all),5,6.751416157,False,New participant,0.8514161568
+54,5,54.6,5.86,12,4.37,Trees (all),5,5.235238114,False,New participant,0.8652381145
+55,5,54.6,5.86,24.35,1.57,Trees (all),5,1.756251027,False,New participant,0.1862510269
+56,6,80,4,0,0,Mean,6,5.090909091,False,New participant,5.090909091
+57,6,80,4,0.27,1.29,Mean,6,5.090909091,False,New participant,3.800909091
+58,6,80,4,0.58,3.08,Mean,6,5.090909091,False,New participant,2.010909091
+59,6,80,4,1.15,6.44,Mean,6,5.090909091,False,New participant,-1.349090909
+60,6,80,4,2.03,6.32,Mean,6,5.090909091,False,New participant,-1.229090909
+61,6,80,4,3.57,5.53,Mean,6,5.090909091,False,New participant,-0.4390909091
+62,6,80,4,5,4.94,Mean,6,5.090909091,False,New participant,0.1509090909
+63,6,80,4,7,4.02,Mean,6,5.090909091,False,New participant,1.070909091
+64,6,80,4,9.22,3.46,Mean,6,5.090909091,False,New participant,1.630909091
+65,6,80,4,12.1,2.78,Mean,6,5.090909091,False,New participant,2.310909091
+66,6,80,4,23.85,0.92,Mean,6,5.090909091,False,New participant,4.170909091
+56,6,80,4,0,0,Time spline,6,0.1098712182,False,New participant,0.1098712182
+57,6,80,4,0.27,1.29,Time spline,6,3.043207183,False,New participant,1.753207183
+58,6,80,4,0.58,3.08,Time spline,6,5.723595157,False,New participant,2.643595157
+59,6,80,4,1.15,6.44,Time spline,6,8.174639357,False,New participant,1.734639357
+60,6,80,4,2.03,6.32,Time spline,6,8.315235682,False,New participant,1.995235682
+61,6,80,4,3.57,5.53,Time spline,6,7.453822231,False,New participant,1.923822231
+62,6,80,4,5,4.94,Time spline,6,6.872385829,False,New participant,1.932385829
+63,6,80,4,7,4.02,Time spline,6,6.041447194,False,New participant,2.021447194
+64,6,80,4,9.22,3.46,Time spline,6,5.091608946,False,New participant,1.631608946
+65,6,80,4,12.1,2.78,Time spline,6,3.963415256,False,New participant,1.183415256
+66,6,80,4,23.85,0.92,Time spline,6,1.480089645,False,New participant,0.5600896449
+56,6,80,4,0,0,Trees (time),6,0.4852482553,False,New participant,0.4852482553
+57,6,80,4,0.27,1.29,Trees (time),6,3.297439946,False,New participant,2.007439946
+58,6,80,4,0.58,3.08,Trees (time),6,5.83093618,False,New participant,2.75093618
+59,6,80,4,1.15,6.44,Trees (time),6,8.205684172,False,New participant,1.765684172
+60,6,80,4,2.03,6.32,Trees (time),6,7.875727393,False,New participant,1.555727393
+61,6,80,4,3.57,5.53,Trees (time),6,7.565603764,False,New participant,2.035603764
+62,6,80,4,5,4.94,Trees (time),6,6.637449591,False,New participant,1.697449591
+63,6,80,4,7,4.02,Trees (time),6,5.979618038,False,New participant,1.959618038
+64,6,80,4,9.22,3.46,Trees (time),6,5.3555869,False,New participant,1.8955869
+65,6,80,4,12.1,2.78,Trees (time),6,4.117413235,False,New participant,1.337413235
+66,6,80,4,23.85,0.92,Trees (time),6,1.555932915,False,New participant,0.6359329145
+56,6,80,4,0,0,Trees (all),6,1.279576515,False,New participant,1.279576515
+57,6,80,4,0.27,1.29,Trees (all),6,4.099891005,False,New participant,2.809891005
+58,6,80,4,0.58,3.08,Trees (all),6,6.600811503,False,New participant,3.520811503
+59,6,80,4,1.15,6.44,Trees (all),6,8.663478598,False,New participant,2.223478598
+60,6,80,4,2.03,6.32,Trees (all),6,8.68484537,False,New participant,2.36484537
+61,6,80,4,3.57,5.53,Trees (all),6,8.19573037,False,New participant,2.66573037
+62,6,80,4,5,4.94,Trees (all),6,7.507169028,False,New participant,2.567169028
+63,6,80,4,7,4.02,Trees (all),6,6.789073413,False,New participant,2.769073413
+64,6,80,4,9.22,3.46,Trees (all),6,6.166259315,False,New participant,2.706259315
+65,6,80,4,12.1,2.78,Trees (all),6,4.494343268,False,New participant,1.714343268
+66,6,80,4,23.85,0.92,Trees (all),6,1.933470972,False,New participant,1.013470972
+67,7,64.6,4.95,0,0.15,Mean,7,5.055867769,False,New participant,4.905867769
+68,7,64.6,4.95,0.25,0.85,Mean,7,5.055867769,False,New participant,4.205867769
+69,7,64.6,4.95,0.5,2.35,Mean,7,5.055867769,False,New participant,2.705867769
+70,7,64.6,4.95,1.02,5.02,Mean,7,5.055867769,False,New participant,0.0358677686
+71,7,64.6,4.95,2.02,6.58,Mean,7,5.055867769,False,New participant,-1.524132231
+72,7,64.6,4.95,3.48,7.09,Mean,7,5.055867769,False,New participant,-2.034132231
+73,7,64.6,4.95,5,6.66,Mean,7,5.055867769,False,New participant,-1.604132231
+74,7,64.6,4.95,6.98,5.25,Mean,7,5.055867769,False,New participant,-0.1941322314
+75,7,64.6,4.95,9,4.39,Mean,7,5.055867769,False,New participant,0.6658677686
+76,7,64.6,4.95,12.05,3.53,Mean,7,5.055867769,False,New participant,1.525867769
+77,7,64.6,4.95,24.22,1.15,Mean,7,5.055867769,False,New participant,3.905867769
+67,7,64.6,4.95,0,0.15,Time spline,7,0.09928699112,False,New participant,-0.05071300888
+68,7,64.6,4.95,0.25,0.85,Time spline,7,2.881931454,False,New participant,2.031931454
+69,7,64.6,4.95,0.5,2.35,Time spline,7,5.181764637,False,New participant,2.831764637
+70,7,64.6,4.95,1.02,5.02,Time spline,7,7.900164187,False,New participant,2.880164187
+71,7,64.6,4.95,2.02,6.58,Time spline,7,8.274442401,False,New participant,1.694442401
+72,7,64.6,4.95,3.48,7.09,Time spline,7,7.363953618,False,New participant,0.2739536185
+73,7,64.6,4.95,5,6.66,Time spline,7,6.734450622,False,New participant,0.07445062163
+74,7,64.6,4.95,6.98,5.25,Time spline,7,5.932692504,False,New participant,0.6826925043
+75,7,64.6,4.95,9,4.39,Time spline,7,5.093112749,False,New participant,0.703112749
+76,7,64.6,4.95,12.05,3.53,Time spline,7,3.921748572,False,New participant,0.391748572
+77,7,64.6,4.95,24.22,1.15,Time spline,7,1.450369196,False,New participant,0.3003691957
+67,7,64.6,4.95,0,0.15,Trees (time),7,0.4473928807,False,New participant,0.2973928807
+68,7,64.6,4.95,0.25,0.85,Trees (time),7,3.184464872,False,New participant,2.334464872
+69,7,64.6,4.95,0.5,2.35,Trees (time),7,5.275445501,False,New participant,2.925445501
+70,7,64.6,4.95,1.02,5.02,Trees (time),7,7.611059784,False,New participant,2.591059784
+71,7,64.6,4.95,2.02,6.58,Trees (time),7,7.912530606,False,New participant,1.332530606
+72,7,64.6,4.95,3.48,7.09,Trees (time),7,7.595503449,False,New participant,0.5055034491
+73,7,64.6,4.95,5,6.66,Trees (time),7,6.480105235,False,New participant,-0.179894765
+74,7,64.6,4.95,6.98,5.25,Trees (time),7,5.807702286,False,New participant,0.5577022862
+75,7,64.6,4.95,9,4.39,Trees (time),7,5.046648366,False,New participant,0.6566483657
+76,7,64.6,4.95,12.05,3.53,Trees (time),7,4.018001658,False,New participant,0.4880016582
+77,7,64.6,4.95,24.22,1.15,Trees (time),7,1.379553599,False,New participant,0.2295535993
+67,7,64.6,4.95,0,0.15,Trees (all),7,0.4346445527,False,New participant,0.2846445527
+68,7,64.6,4.95,0.25,0.85,Trees (all),7,3.57685387,False,New participant,2.72685387
+69,7,64.6,4.95,0.5,2.35,Trees (all),7,5.643181131,False,New participant,3.293181131
+70,7,64.6,4.95,1.02,5.02,Trees (all),7,7.647706491,False,New participant,2.627706491
+71,7,64.6,4.95,2.02,6.58,Trees (all),7,7.401987653,False,New participant,0.8219876527
+72,7,64.6,4.95,3.48,7.09,Trees (all),7,6.626449733,False,New participant,-0.463550267
+73,7,64.6,4.95,5,6.66,Trees (all),7,5.948764709,False,New participant,-0.711235291
+74,7,64.6,4.95,6.98,5.25,Trees (all),7,5.05228676,False,New participant,-0.1977132395
+75,7,64.6,4.95,9,4.39,Trees (all),7,4.651586041,False,New participant,0.2615860414
+76,7,64.6,4.95,12.05,3.53,Trees (all),7,3.672917035,False,New participant,0.1429170346
+77,7,64.6,4.95,24.22,1.15,Trees (all),7,1.150134767,False,New participant,0.0001347667148
+78,8,70.5,4.53,0,0,Mean,8,5.023057851,False,New participant,5.023057851
+79,8,70.5,4.53,0.25,3.05,Mean,8,5.023057851,False,New participant,1.973057851
+80,8,70.5,4.53,0.52,3.05,Mean,8,5.023057851,False,New participant,1.973057851
+81,8,70.5,4.53,0.98,7.31,Mean,8,5.023057851,False,New participant,-2.286942149
+82,8,70.5,4.53,2.02,7.56,Mean,8,5.023057851,False,New participant,-2.536942149
+83,8,70.5,4.53,3.53,6.59,Mean,8,5.023057851,False,New participant,-1.566942149
+84,8,70.5,4.53,5.05,5.88,Mean,8,5.023057851,False,New participant,-0.8569421488
+85,8,70.5,4.53,7.15,4.73,Mean,8,5.023057851,False,New participant,0.2930578512
+86,8,70.5,4.53,9.07,4.57,Mean,8,5.023057851,False,New participant,0.4530578512
+87,8,70.5,4.53,12.1,3,Mean,8,5.023057851,False,New participant,2.023057851
+88,8,70.5,4.53,24.12,1.25,Mean,8,5.023057851,False,New participant,3.773057851
+78,8,70.5,4.53,0,0,Time spline,8,0.1003747615,False,New participant,0.1003747615
+79,8,70.5,4.53,0.25,3.05,Time spline,8,2.736792783,False,New participant,-0.3132072171
+80,8,70.5,4.53,0.52,3.05,Time spline,8,5.177171341,False,New participant,2.127171341
+81,8,70.5,4.53,0.98,7.31,Time spline,8,7.630621003,False,New participant,0.3206210031
+82,8,70.5,4.53,2.02,7.56,Time spline,8,8.207824461,False,New participant,0.6478244613
+83,8,70.5,4.53,3.53,6.59,Time spline,8,7.35782614,False,New participant,0.7678261399
+84,8,70.5,4.53,5.05,5.88,Time spline,8,6.760868151,False,New participant,0.8808681514
+85,8,70.5,4.53,7.15,4.73,Time spline,8,5.906610733,False,New participant,1.176610733
+86,8,70.5,4.53,9.07,4.57,Time spline,8,5.095257586,False,New participant,0.5252575861
+87,8,70.5,4.53,12.1,3,Time spline,8,3.916954131,False,New participant,0.9169541311
+88,8,70.5,4.53,24.12,1.25,Time spline,8,1.44688985,False,New participant,0.1968898498
+78,8,70.5,4.53,0,0,Trees (time),8,0.5543732473,False,New participant,0.5543732473
+79,8,70.5,4.53,0.25,3.05,Trees (time),8,2.800394203,False,New participant,-0.2496057966
+80,8,70.5,4.53,0.52,3.05,Trees (time),8,5.72627618,False,New participant,2.67627618
+81,8,70.5,4.53,0.98,7.31,Trees (time),8,7.756337289,False,New participant,0.4463372893
+82,8,70.5,4.53,2.02,7.56,Trees (time),8,7.75214651,False,New participant,0.19214651
+83,8,70.5,4.53,3.53,6.59,Trees (time),8,7.490596601,False,New participant,0.9005966008
+84,8,70.5,4.53,5.05,5.88,Trees (time),8,7.205999903,False,New participant,1.325999903
+85,8,70.5,4.53,7.15,4.73,Trees (time),8,5.869607809,False,New participant,1.139607809
+86,8,70.5,4.53,9.07,4.57,Trees (time),8,5.190216005,False,New participant,0.6202160048
+87,8,70.5,4.53,12.1,3,Trees (time),8,4.04593923,False,New participant,1.04593923
+88,8,70.5,4.53,24.12,1.25,Trees (time),8,1.352390629,False,New participant,0.1023906286
+78,8,70.5,4.53,0,0,Trees (all),8,0.2779840741,False,New participant,0.2779840741
+79,8,70.5,4.53,0.25,3.05,Trees (all),8,2.981273333,False,New participant,-0.06872666667
+80,8,70.5,4.53,0.52,3.05,Trees (all),8,6.310412251,False,New participant,3.260412251
+81,8,70.5,4.53,0.98,7.31,Trees (all),8,7.960842063,False,New participant,0.6508420635
+82,8,70.5,4.53,2.02,7.56,Trees (all),8,7.858198175,False,New participant,0.2981981746
+83,8,70.5,4.53,3.53,6.59,Trees (all),8,7.103139947,False,New participant,0.5131399471
+84,8,70.5,4.53,5.05,5.88,Trees (all),8,6.594934048,False,New participant,0.7149340476
+85,8,70.5,4.53,7.15,4.73,Trees (all),8,5.361618552,False,New participant,0.6316185522
+86,8,70.5,4.53,9.07,4.57,Trees (all),8,4.898319026,False,New participant,0.328319026
+87,8,70.5,4.53,12.1,3,Trees (all),8,3.691978153,False,New participant,0.691978153
+88,8,70.5,4.53,24.12,1.25,Trees (all),8,1.102443949,False,New participant,-0.147556051
+89,9,86.4,3.1,0,0,Mean,9,4.966528926,False,New participant,4.966528926
+90,9,86.4,3.1,0.3,7.37,Mean,9,4.966528926,False,New participant,-2.403471074
+91,9,86.4,3.1,0.63,9.03,Mean,9,4.966528926,False,New participant,-4.063471074
+92,9,86.4,3.1,1.05,7.14,Mean,9,4.966528926,False,New participant,-2.173471074
+93,9,86.4,3.1,2.02,6.33,Mean,9,4.966528926,False,New participant,-1.363471074
+94,9,86.4,3.1,3.53,5.66,Mean,9,4.966528926,False,New participant,-0.6934710744
+95,9,86.4,3.1,5.02,5.67,Mean,9,4.966528926,False,New participant,-0.7034710744
+96,9,86.4,3.1,7.17,4.24,Mean,9,4.966528926,False,New participant,0.7265289256
+97,9,86.4,3.1,8.8,4.11,Mean,9,4.966528926,False,New participant,0.8565289256
+98,9,86.4,3.1,11.6,3.16,Mean,9,4.966528926,False,New participant,1.806528926
+99,9,86.4,3.1,24.43,1.12,Mean,9,4.966528926,False,New participant,3.846528926
+89,9,86.4,3.1,0,0,Time spline,9,0.1144483236,False,New participant,0.1144483236
+90,9,86.4,3.1,0.3,7.37,Time spline,9,2.814575531,False,New participant,-4.555424469
+91,9,86.4,3.1,0.63,9.03,Time spline,9,5.696667858,False,New participant,-3.333332142
+92,9,86.4,3.1,1.05,7.14,Time spline,9,7.756378372,False,New participant,0.6163783716
+93,9,86.4,3.1,2.02,6.33,Time spline,9,8.295889893,False,New participant,1.965889893
+94,9,86.4,3.1,3.53,5.66,Time spline,9,7.472820984,False,New participant,1.812820984
+95,9,86.4,3.1,5.02,5.67,Time spline,9,6.829323821,False,New participant,1.159323821
+96,9,86.4,3.1,7.17,4.24,Time spline,9,5.91507495,False,New participant,1.67507495
+97,9,86.4,3.1,8.8,4.11,Time spline,9,5.226174076,False,New participant,1.116174076
+98,9,86.4,3.1,11.6,3.16,Time spline,9,4.126335519,False,New participant,0.9663355187
+99,9,86.4,3.1,24.43,1.12,Time spline,9,1.447385668,False,New participant,0.3273856681
+89,9,86.4,3.1,0,0,Trees (time),9,0.3936908514,False,New participant,0.3936908514
+90,9,86.4,3.1,0.3,7.37,Trees (time),9,2.597272759,False,New participant,-4.772727241
+91,9,86.4,3.1,0.63,9.03,Trees (time),9,5.069703265,False,New participant,-3.960296735
+92,9,86.4,3.1,1.05,7.14,Trees (time),9,7.581958981,False,New participant,0.4419589812
+93,9,86.4,3.1,2.02,6.33,Trees (time),9,7.940876222,False,New participant,1.610876222
+94,9,86.4,3.1,3.53,5.66,Trees (time),9,7.763327582,False,New participant,2.103327582
+95,9,86.4,3.1,5.02,5.67,Trees (time),9,6.59516513,False,New participant,0.9251651297
+96,9,86.4,3.1,7.17,4.24,Trees (time),9,5.997259954,False,New participant,1.757259954
+97,9,86.4,3.1,8.8,4.11,Trees (time),9,5.100932185,False,New participant,0.9909321845
+98,9,86.4,3.1,11.6,3.16,Trees (time),9,4.148797012,False,New participant,0.9887970124
+99,9,86.4,3.1,24.43,1.12,Trees (time),9,1.675435123,False,New participant,0.5554351231
+89,9,86.4,3.1,0,0,Trees (all),9,0.4972888769,False,New participant,0.4972888769
+90,9,86.4,3.1,0.3,7.37,Trees (all),9,2.336659788,False,New participant,-5.033340212
+91,9,86.4,3.1,0.63,9.03,Trees (all),9,4.894792169,False,New participant,-4.135207831
+92,9,86.4,3.1,1.05,7.14,Trees (all),9,7.570926085,False,New participant,0.4309260847
+93,9,86.4,3.1,2.02,6.33,Trees (all),9,7.384385661,False,New participant,1.054385661
+94,9,86.4,3.1,3.53,5.66,Trees (all),9,6.49273418,False,New participant,0.8327341799
+95,9,86.4,3.1,5.02,5.67,Trees (all),9,6.034117143,False,New participant,0.3641171429
+96,9,86.4,3.1,7.17,4.24,Trees (all),9,5.354390423,False,New participant,1.114390423
+97,9,86.4,3.1,8.8,4.11,Trees (all),9,4.948934365,False,New participant,0.8389343651
+98,9,86.4,3.1,11.6,3.16,Trees (all),9,4.313604762,False,New participant,1.153604762
+99,9,86.4,3.1,24.43,1.12,Trees (all),9,2.03002658,False,New participant,0.9100265801
+100,10,58.2,5.5,0,0.24,Mean,10,4.872231405,False,New participant,4.632231405
+101,10,58.2,5.5,0.37,2.89,Mean,10,4.872231405,False,New participant,1.982231405
+102,10,58.2,5.5,0.77,5.22,Mean,10,4.872231405,False,New participant,-0.347768595
+103,10,58.2,5.5,1.02,6.41,Mean,10,4.872231405,False,New participant,-1.537768595
+104,10,58.2,5.5,2.05,7.83,Mean,10,4.872231405,False,New participant,-2.957768595
+105,10,58.2,5.5,3.55,10.21,Mean,10,4.872231405,False,New participant,-5.337768595
+106,10,58.2,5.5,5.05,9.18,Mean,10,4.872231405,False,New participant,-4.307768595
+107,10,58.2,5.5,7.08,8.02,Mean,10,4.872231405,False,New participant,-3.147768595
+108,10,58.2,5.5,9.38,7.14,Mean,10,4.872231405,False,New participant,-2.267768595
+109,10,58.2,5.5,12.1,5.68,Mean,10,4.872231405,False,New participant,-0.807768595
+110,10,58.2,5.5,23.7,2.42,Mean,10,4.872231405,False,New participant,2.452231405
+100,10,58.2,5.5,0,0.24,Time spline,10,0.08509294284,False,New participant,-0.1549070572
+101,10,58.2,5.5,0.37,2.89,Time spline,10,3.911752862,False,New participant,1.021752862
+102,10,58.2,5.5,0.77,5.22,Time spline,10,6.877495847,False,New participant,1.657495847
+103,10,58.2,5.5,1.02,6.41,Time spline,10,7.874244836,False,New participant,1.464244836
+104,10,58.2,5.5,2.05,7.83,Time spline,10,8.09931785,False,New participant,0.2693178501
+105,10,58.2,5.5,3.55,10.21,Time spline,10,7.06913566,False,New participant,-3.14086434
+106,10,58.2,5.5,5.05,9.18,Time spline,10,6.465861724,False,New participant,-2.714138276
+107,10,58.2,5.5,7.08,8.02,Time spline,10,5.65308755,False,New participant,-2.36691245
+108,10,58.2,5.5,9.38,7.14,Time spline,10,4.696973156,False,New participant,-2.443026844
+109,10,58.2,5.5,12.1,5.68,Time spline,10,3.670731236,False,New participant,-2.009268764
+110,10,58.2,5.5,23.7,2.42,Time spline,10,1.346415204,False,New participant,-1.073584796
+100,10,58.2,5.5,0,0.24,Trees (time),10,0.4240902555,False,New participant,0.1840902555
+101,10,58.2,5.5,0.37,2.89,Trees (time),10,3.879766849,False,New participant,0.9897668491
+102,10,58.2,5.5,0.77,5.22,Trees (time),10,6.646885517,False,New participant,1.426885517
+103,10,58.2,5.5,1.02,6.41,Trees (time),10,7.175884762,False,New participant,0.7658847622
+104,10,58.2,5.5,2.05,7.83,Trees (time),10,7.626927919,False,New participant,-0.2030720809
+105,10,58.2,5.5,3.55,10.21,Trees (time),10,6.978620159,False,New participant,-3.231379841
+106,10,58.2,5.5,5.05,9.18,Trees (time),10,6.668576283,False,New participant,-2.511423717
+107,10,58.2,5.5,7.08,8.02,Trees (time),10,5.614831958,False,New participant,-2.405168042
+108,10,58.2,5.5,9.38,7.14,Trees (time),10,4.718593743,False,New participant,-2.421406257
+109,10,58.2,5.5,12.1,5.68,Trees (time),10,3.649166369,False,New participant,-2.030833631
+110,10,58.2,5.5,23.7,2.42,Trees (time),10,1.367881771,False,New participant,-1.052118229
+100,10,58.2,5.5,0,0.24,Trees (all),10,0.7440530832,False,New participant,0.5040530832
+101,10,58.2,5.5,0.37,2.89,Trees (all),10,3.321802174,False,New participant,0.4318021741
+102,10,58.2,5.5,0.77,5.22,Trees (all),10,6.954937477,False,New participant,1.734937477
+103,10,58.2,5.5,1.02,6.41,Trees (all),10,8.24918672,False,New participant,1.83918672
+104,10,58.2,5.5,2.05,7.83,Trees (all),10,8.730065709,False,New participant,0.9000657095
+105,10,58.2,5.5,3.55,10.21,Trees (all),10,8.521490693,False,New participant,-1.688509307
+106,10,58.2,5.5,5.05,9.18,Trees (all),10,7.724454584,False,New participant,-1.455545416
+107,10,58.2,5.5,7.08,8.02,Trees (all),10,6.43240214,False,New participant,-1.58759786
+108,10,58.2,5.5,9.38,7.14,Trees (all),10,5.428372083,False,New participant,-1.711627917
+109,10,58.2,5.5,12.1,5.68,Trees (all),10,4.062429598,False,New participant,-1.617570402
+110,10,58.2,5.5,23.7,2.42,Trees (all),10,1.317040584,False,New participant,-1.102959416
+111,11,65,4.92,0,0,Mean,11,5.001322314,False,New participant,5.001322314
+112,11,65,4.92,0.25,4.86,Mean,11,5.001322314,False,New participant,0.141322314
+113,11,65,4.92,0.5,7.24,Mean,11,5.001322314,False,New participant,-2.238677686
+114,11,65,4.92,0.98,8,Mean,11,5.001322314,False,New participant,-2.998677686
+115,11,65,4.92,1.98,6.81,Mean,11,5.001322314,False,New participant,-1.808677686
+116,11,65,4.92,3.6,5.87,Mean,11,5.001322314,False,New participant,-0.868677686
+117,11,65,4.92,5.02,5.22,Mean,11,5.001322314,False,New participant,-0.218677686
+118,11,65,4.92,7.03,4.45,Mean,11,5.001322314,False,New participant,0.551322314
+119,11,65,4.92,9.03,3.62,Mean,11,5.001322314,False,New participant,1.381322314
+120,11,65,4.92,12.12,2.69,Mean,11,5.001322314,False,New participant,2.311322314
+121,11,65,4.92,24.08,0.86,Mean,11,5.001322314,False,New participant,4.141322314
+111,11,65,4.92,0,0,Time spline,11,0.1022320399,False,New participant,0.1022320399
+112,11,65,4.92,0.25,4.86,Time spline,11,2.448741911,False,New participant,-2.411258089
+113,11,65,4.92,0.5,7.24,Time spline,11,4.761843087,False,New participant,-2.478156913
+114,11,65,4.92,0.98,8,Time spline,11,7.524410053,False,New participant,-0.4755899468
+115,11,65,4.92,1.98,6.81,Time spline,11,8.280954054,False,New participant,1.470954054
+116,11,65,4.92,3.6,5.87,Time spline,11,7.417044013,False,New participant,1.547044013
+117,11,65,4.92,5.02,5.22,Time spline,11,6.83408326,False,New participant,1.61408326
+118,11,65,4.92,7.03,4.45,Time spline,11,5.99905002,False,New participant,1.54905002
+119,11,65,4.92,9.03,3.62,Time spline,11,5.15679244,False,New participant,1.53679244
+120,11,65,4.92,12.12,2.69,Time spline,11,3.961425883,False,New participant,1.271425883
+121,11,65,4.92,24.08,0.86,Time spline,11,1.480402191,False,New participant,0.6204021913
+111,11,65,4.92,0,0,Trees (time),11,0.5004981056,False,New participant,0.5004981056
+112,11,65,4.92,0.25,4.86,Trees (time),11,2.407061706,False,New participant,-2.452938294
+113,11,65,4.92,0.5,7.24,Trees (time),11,4.002876724,False,New participant,-3.237123276
+114,11,65,4.92,0.98,8,Trees (time),11,7.637098705,False,New participant,-0.3629012954
+115,11,65,4.92,1.98,6.81,Trees (time),11,7.928183937,False,New participant,1.118183937
+116,11,65,4.92,3.6,5.87,Trees (time),11,7.50849619,False,New participant,1.63849619
+117,11,65,4.92,5.02,5.22,Trees (time),11,6.685865201,False,New participant,1.465865201
+118,11,65,4.92,7.03,4.45,Trees (time),11,6.099072303,False,New participant,1.649072303
+119,11,65,4.92,9.03,3.62,Trees (time),11,5.237918212,False,New participant,1.617918212
+120,11,65,4.92,12.12,2.69,Trees (time),11,4.19420976,False,New participant,1.50420976
+121,11,65,4.92,24.08,0.86,Trees (time),11,1.444813045,False,New participant,0.5848130453
+111,11,65,4.92,0,0,Trees (all),11,0.3864135185,False,New participant,0.3864135185
+112,11,65,4.92,0.25,4.86,Trees (all),11,1.819480339,False,New participant,-3.040519661
+113,11,65,4.92,0.5,7.24,Trees (all),11,3.419747593,False,New participant,-3.820252407
+114,11,65,4.92,0.98,8,Trees (all),11,6.460397864,False,New participant,-1.539602136
+115,11,65,4.92,1.98,6.81,Trees (all),11,6.887645281,False,New participant,0.07764528139
+116,11,65,4.92,3.6,5.87,Trees (all),11,6.943204815,False,New participant,1.073204815
+117,11,65,4.92,5.02,5.22,Trees (all),11,6.381864206,False,New participant,1.161864206
+118,11,65,4.92,7.03,4.45,Trees (all),11,5.647542619,False,New participant,1.197542619
+119,11,65,4.92,9.03,3.62,Trees (all),11,4.99915248,False,New participant,1.37915248
+120,11,65,4.92,12.12,2.69,Trees (all),11,3.906858446,False,New participant,1.216858446
+121,11,65,4.92,24.08,0.86,Trees (all),11,1.230994978,False,New participant,0.3709949784
+122,12,60.5,5.3,0,0,Mean,12,4.919586777,False,New participant,4.919586777
+123,12,60.5,5.3,0.25,1.25,Mean,12,4.919586777,False,New participant,3.669586777
+124,12,60.5,5.3,0.5,3.96,Mean,12,4.919586777,False,New participant,0.9595867769
+125,12,60.5,5.3,1,7.82,Mean,12,4.919586777,False,New participant,-2.900413223
+126,12,60.5,5.3,2,9.72,Mean,12,4.919586777,False,New participant,-4.800413223
+127,12,60.5,5.3,3.52,9.75,Mean,12,4.919586777,False,New participant,-4.830413223
+128,12,60.5,5.3,5.07,8.57,Mean,12,4.919586777,False,New participant,-3.650413223
+129,12,60.5,5.3,7.07,6.59,Mean,12,4.919586777,False,New participant,-1.670413223
+130,12,60.5,5.3,9.03,6.11,Mean,12,4.919586777,False,New participant,-1.190413223
+131,12,60.5,5.3,12.05,4.57,Mean,12,4.919586777,False,New participant,0.3495867769
+132,12,60.5,5.3,24.15,1.17,Mean,12,4.919586777,False,New participant,3.749586777
+122,12,60.5,5.3,0,0,Time spline,12,0.1133621496,False,New participant,0.1133621496
+123,12,60.5,5.3,0.25,1.25,Time spline,12,2.83007679,False,New participant,1.58007679
+124,12,60.5,5.3,0.5,3.96,Time spline,12,5.054100703,False,New participant,1.094100703
+125,12,60.5,5.3,1,7.82,Time spline,12,7.609055118,False,New participant,-0.2109448821
+126,12,60.5,5.3,2,9.72,Time spline,12,8.006301378,False,New participant,-1.713698622
+127,12,60.5,5.3,3.52,9.75,Time spline,12,7.101554091,False,New participant,-2.648445909
+128,12,60.5,5.3,5.07,8.57,Time spline,12,6.529947387,False,New participant,-2.040052613
+129,12,60.5,5.3,7.07,6.59,Time spline,12,5.757977638,False,New participant,-0.8320223615
+130,12,60.5,5.3,9.03,6.11,Time spline,12,4.953034353,False,New participant,-1.156965647
+131,12,60.5,5.3,12.05,4.57,Time spline,12,3.811795896,False,New participant,-0.7582041038
+132,12,60.5,5.3,24.15,1.17,Time spline,12,1.450163342,False,New participant,0.2801633421
+122,12,60.5,5.3,0,0,Trees (time),12,0.4970520154,False,New participant,0.4970520154
+123,12,60.5,5.3,0.25,1.25,Trees (time),12,3.110850327,False,New participant,1.860850327
+124,12,60.5,5.3,0.5,3.96,Trees (time),12,4.859380308,False,New participant,0.8993803084
+125,12,60.5,5.3,1,7.82,Trees (time),12,8.537597141,False,New participant,0.7175971415
+126,12,60.5,5.3,2,9.72,Trees (time),12,7.573524527,False,New participant,-2.146475473
+127,12,60.5,5.3,3.52,9.75,Trees (time),12,7.1589263,False,New participant,-2.5910737
+128,12,60.5,5.3,5.07,8.57,Trees (time),12,6.994925034,False,New participant,-1.575074966
+129,12,60.5,5.3,7.07,6.59,Trees (time),12,6.081257035,False,New participant,-0.5087429646
+130,12,60.5,5.3,9.03,6.11,Trees (time),12,4.953382807,False,New participant,-1.156617193
+131,12,60.5,5.3,12.05,4.57,Trees (time),12,3.841655721,False,New participant,-0.7283442794
+132,12,60.5,5.3,24.15,1.17,Trees (time),12,1.370896473,False,New participant,0.2008964725
+122,12,60.5,5.3,0,0,Trees (all),12,0.383189822,False,New participant,0.383189822
+123,12,60.5,5.3,0.25,1.25,Trees (all),12,2.772862222,False,New participant,1.522862222
+124,12,60.5,5.3,0.5,3.96,Trees (all),12,4.635095604,False,New participant,0.6750956037
+125,12,60.5,5.3,1,7.82,Trees (all),12,7.053492011,False,New participant,-0.7665079894
+126,12,60.5,5.3,2,9.72,Trees (all),12,7.403595455,False,New participant,-2.316404545
+127,12,60.5,5.3,3.52,9.75,Trees (all),12,8.273184392,False,New participant,-1.476815608
+128,12,60.5,5.3,5.07,8.57,Trees (all),12,7.933131746,False,New participant,-0.636868254
+129,12,60.5,5.3,7.07,6.59,Trees (all),12,6.913062126,False,New participant,0.323062126
+130,12,60.5,5.3,9.03,6.11,Trees (all),12,5.870866162,False,New participant,-0.2391338384
+131,12,60.5,5.3,12.05,4.57,Trees (all),12,4.413634596,False,New participant,-0.156365404
+132,12,60.5,5.3,24.15,1.17,Trees (all),12,1.592432941,False,New participant,0.4224329413
+20,2,72.4,4.4,9,4.55,Mean,1,5.095785124,True,Random rows,0.545785124
+27,3,70.5,4.53,2.02,7.8,Mean,1,5.095785124,True,Random rows,-2.704214876
+32,3,70.5,4.53,12.15,3.7,Mean,1,5.095785124,True,Random rows,1.395785124
+45,5,54.6,5.86,0,0,Mean,1,5.095785124,True,Random rows,5.095785124
+56,6,80,4,0,0,Mean,1,5.095785124,True,Random rows,5.095785124
+57,6,80,4,0.27,1.29,Mean,1,5.095785124,True,Random rows,3.805785124
+65,6,80,4,12.1,2.78,Mean,1,5.095785124,True,Random rows,2.315785124
+77,7,64.6,4.95,24.22,1.15,Mean,1,5.095785124,True,Random rows,3.945785124
+84,8,70.5,4.53,5.05,5.88,Mean,1,5.095785124,True,Random rows,-0.784214876
+118,11,65,4.92,7.03,4.45,Mean,1,5.095785124,True,Random rows,0.645785124
+129,12,60.5,5.3,7.07,6.59,Mean,1,5.095785124,True,Random rows,-1.494214876
+20,2,72.4,4.4,9,4.55,Time spline,1,5.129346273,True,Random rows,0.5793462727
+27,3,70.5,4.53,2.02,7.8,Time spline,1,8.155556103,True,Random rows,0.3555561032
+32,3,70.5,4.53,12.15,3.7,Time spline,1,3.934882801,True,Random rows,0.2348828007
+45,5,54.6,5.86,0,0,Time spline,1,0.123973371,True,Random rows,0.123973371
+56,6,80,4,0,0,Time spline,1,0.123973371,True,Random rows,0.123973371
+57,6,80,4,0.27,1.29,Time spline,1,2.998616335,True,Random rows,1.708616335
+65,6,80,4,12.1,2.78,Time spline,1,3.952609107,True,Random rows,1.172609107
+77,7,64.6,4.95,24.22,1.15,Time spline,1,1.456037812,True,Random rows,0.3060378122
+84,8,70.5,4.53,5.05,5.88,Time spline,1,6.731564106,True,Random rows,0.8515641062
+118,11,65,4.92,7.03,4.45,Time spline,1,5.933874047,True,Random rows,1.483874047
+129,12,60.5,5.3,7.07,6.59,Time spline,1,5.917452203,True,Random rows,-0.6725477974
+20,2,72.4,4.4,9,4.55,Trees (time),1,5.032003818,True,Random rows,0.4820038178
+27,3,70.5,4.53,2.02,7.8,Trees (time),1,7.749219952,True,Random rows,-0.05078004826
+32,3,70.5,4.53,12.15,3.7,Trees (time),1,4.151299696,True,Random rows,0.4512996957
+45,5,54.6,5.86,0,0,Trees (time),1,0.5212788198,True,Random rows,0.5212788198
+56,6,80,4,0,0,Trees (time),1,0.5212788198,True,Random rows,0.5212788198
+57,6,80,4,0.27,1.29,Trees (time),1,3.27732928,True,Random rows,1.98732928
+65,6,80,4,12.1,2.78,Trees (time),1,4.150433029,True,Random rows,1.370433029
+77,7,64.6,4.95,24.22,1.15,Trees (time),1,1.418588301,True,Random rows,0.2685883007
+84,8,70.5,4.53,5.05,5.88,Trees (time),1,7.207835024,True,Random rows,1.327835024
+118,11,65,4.92,7.03,4.45,Trees (time),1,6.094627166,True,Random rows,1.644627166
+129,12,60.5,5.3,7.07,6.59,Trees (time),1,6.229197166,True,Random rows,-0.360802834
+20,2,72.4,4.4,9,4.55,Trees (all),1,5.012210051,True,Random rows,0.4622100505
+27,3,70.5,4.53,2.02,7.8,Trees (all),1,7.726808102,True,Random rows,-0.07319189847
+32,3,70.5,4.53,12.15,3.7,Trees (all),1,3.556949466,True,Random rows,-0.1430505339
+45,5,54.6,5.86,0,0,Trees (all),1,2.290069921,True,Random rows,2.290069921
+56,6,80,4,0,0,Trees (all),1,0.6741829101,True,Random rows,0.6741829101
+57,6,80,4,0.27,1.29,Trees (all),1,3.814513968,True,Random rows,2.524513968
+65,6,80,4,12.1,2.78,Trees (all),1,4.310886133,True,Random rows,1.530886133
+77,7,64.6,4.95,24.22,1.15,Trees (all),1,1.216930587,True,Random rows,0.06693058682
+84,8,70.5,4.53,5.05,5.88,Trees (all),1,6.571676368,True,Random rows,0.6916763675
+118,11,65,4.92,7.03,4.45,Trees (all),1,5.473213175,True,Random rows,1.023213175
+129,12,60.5,5.3,7.07,6.59,Trees (all),1,7.362215397,True,Random rows,0.7722153968
+5,1,79.6,4.02,2.02,9.66,Mean,2,4.836694215,True,Random rows,-4.823305785
+11,1,79.6,4.02,24.37,3.28,Mean,2,4.836694215,True,Random rows,1.556694215
+19,2,72.4,4.4,7.03,5.4,Mean,2,4.836694215,True,Random rows,-0.5633057851
+28,3,70.5,4.53,3.62,7.5,Mean,2,4.836694215,True,Random rows,-2.663305785
+37,4,72.7,4.4,1.07,8.6,Mean,2,4.836694215,True,Random rows,-3.763305785
+41,4,72.7,4.4,7.02,5.78,Mean,2,4.836694215,True,Random rows,-0.9433057851
+48,5,54.6,5.86,1,11.4,Mean,2,4.836694215,True,Random rows,-6.563305785
+63,6,80,4,7,4.02,Mean,2,4.836694215,True,Random rows,0.8166942149
+82,8,70.5,4.53,2.02,7.56,Mean,2,4.836694215,True,Random rows,-2.723305785
+99,9,86.4,3.1,24.43,1.12,Mean,2,4.836694215,True,Random rows,3.716694215
+102,10,58.2,5.5,0.77,5.22,Mean,2,4.836694215,True,Random rows,-0.3833057851
+5,1,79.6,4.02,2.02,9.66,Time spline,2,7.973587382,True,Random rows,-1.686412618
+11,1,79.6,4.02,24.37,3.28,Time spline,2,1.266427428,True,Random rows,-2.013572572
+19,2,72.4,4.4,7.03,5.4,Time spline,2,5.981288535,True,Random rows,0.5812885349
+28,3,70.5,4.53,3.62,7.5,Time spline,2,7.259055628,True,Random rows,-0.2409443722
+37,4,72.7,4.4,1.07,8.6,Time spline,2,7.589709791,True,Random rows,-1.010290209
+41,4,72.7,4.4,7.02,5.78,Time spline,2,5.985604198,True,Random rows,0.2056041981
+48,5,54.6,5.86,1,11.4,Time spline,2,7.401282069,True,Random rows,-3.998717931
+63,6,80,4,7,4.02,Time spline,2,5.994229216,True,Random rows,1.974229216
+82,8,70.5,4.53,2.02,7.56,Time spline,2,7.973587382,True,Random rows,0.4135873817
+99,9,86.4,3.1,24.43,1.12,Time spline,2,1.265909041,True,Random rows,0.1459090406
+102,10,58.2,5.5,0.77,5.22,Time spline,2,6.524722771,True,Random rows,1.304722771
+5,1,79.6,4.02,2.02,9.66,Trees (time),2,7.526835594,True,Random rows,-2.133164406
+11,1,79.6,4.02,24.37,3.28,Trees (time),2,1.341142415,True,Random rows,-1.938857585
+19,2,72.4,4.4,7.03,5.4,Trees (time),2,5.992249088,True,Random rows,0.5922490879
+28,3,70.5,4.53,3.62,7.5,Trees (time),2,7.217157271,True,Random rows,-0.2828427291
+37,4,72.7,4.4,1.07,8.6,Trees (time),2,7.41626137,True,Random rows,-1.18373863
+41,4,72.7,4.4,7.02,5.78,Trees (time),2,6.009142421,True,Random rows,0.2291424213
+48,5,54.6,5.86,1,11.4,Trees (time),2,7.536238962,True,Random rows,-3.863761038
+63,6,80,4,7,4.02,Trees (time),2,6.016119247,True,Random rows,1.996119247
+82,8,70.5,4.53,2.02,7.56,Trees (time),2,7.526835594,True,Random rows,-0.03316440572
+99,9,86.4,3.1,24.43,1.12,Trees (time),2,1.341142415,True,Random rows,0.2211424155
+102,10,58.2,5.5,0.77,5.22,Trees (time),2,6.558802492,True,Random rows,1.338802492
+5,1,79.6,4.02,2.02,9.66,Trees (all),2,7.233700476,True,Random rows,-2.426299524
+11,1,79.6,4.02,24.37,3.28,Trees (all),2,1.108768148,True,Random rows,-2.171231852
+19,2,72.4,4.4,7.03,5.4,Trees (all),2,5.621895344,True,Random rows,0.2218953439
+28,3,70.5,4.53,3.62,7.5,Trees (all),2,6.763701089,True,Random rows,-0.7362989105
+37,4,72.7,4.4,1.07,8.6,Trees (all),2,7.852775741,True,Random rows,-0.7472242593
+41,4,72.7,4.4,7.02,5.78,Trees (all),2,5.653112566,True,Random rows,-0.1268874339
+48,5,54.6,5.86,1,11.4,Trees (all),2,7.055598201,True,Random rows,-4.344401799
+63,6,80,4,7,4.02,Trees (all),2,5.953153122,True,Random rows,1.933153122
+82,8,70.5,4.53,2.02,7.56,Trees (all),2,7.700040423,True,Random rows,0.1400404233
+99,9,86.4,3.1,24.43,1.12,Trees (all),2,1.091464444,True,Random rows,-0.02853555556
+102,10,58.2,5.5,0.77,5.22,Trees (all),2,6.130856845,True,Random rows,0.9108568446
+1,1,79.6,4.02,0,0.74,Mean,3,5.027107438,True,Random rows,4.287107438
+12,2,72.4,4.4,0,0,Mean,3,5.027107438,True,Random rows,5.027107438
+13,2,72.4,4.4,0.27,1.72,Mean,3,5.027107438,True,Random rows,3.307107438
+43,4,72.7,4.4,11.98,4.19,Mean,3,5.027107438,True,Random rows,0.837107438
+66,6,80,4,23.85,0.92,Mean,3,5.027107438,True,Random rows,4.107107438
+71,7,64.6,4.95,2.02,6.58,Mean,3,5.027107438,True,Random rows,-1.552892562
+96,9,86.4,3.1,7.17,4.24,Mean,3,5.027107438,True,Random rows,0.787107438
+97,9,86.4,3.1,8.8,4.11,Mean,3,5.027107438,True,Random rows,0.917107438
+109,10,58.2,5.5,12.1,5.68,Mean,3,5.027107438,True,Random rows,-0.652892562
+127,12,60.5,5.3,3.52,9.75,Mean,3,5.027107438,True,Random rows,-4.722892562
+128,12,60.5,5.3,5.07,8.57,Mean,3,5.027107438,True,Random rows,-3.542892562
+1,1,79.6,4.02,0,0.74,Time spline,3,0.05322064856,True,Random rows,-0.6867793514
+12,2,72.4,4.4,0,0,Time spline,3,0.05322064856,True,Random rows,0.05322064856
+13,2,72.4,4.4,0.27,1.72,Time spline,3,2.923384878,True,Random rows,1.203384878
+43,4,72.7,4.4,11.98,4.19,Time spline,3,3.830001032,True,Random rows,-0.3599989681
+66,6,80,4,23.85,0.92,Time spline,3,1.45622469,True,Random rows,0.5362246896
+71,7,64.6,4.95,2.02,6.58,Time spline,3,8.085065961,True,Random rows,1.505065961
+96,9,86.4,3.1,7.17,4.24,Time spline,3,5.826778562,True,Random rows,1.586778562
+97,9,86.4,3.1,8.8,4.11,Time spline,3,5.110022865,True,Random rows,1.000022865
+109,10,58.2,5.5,12.1,5.68,Time spline,3,3.786270661,True,Random rows,-1.893729339
+127,12,60.5,5.3,3.52,9.75,Time spline,3,7.195827756,True,Random rows,-2.554172244
+128,12,60.5,5.3,5.07,8.57,Time spline,3,6.658198228,True,Random rows,-1.911801772
+1,1,79.6,4.02,0,0.74,Trees (time),3,0.4146859532,True,Random rows,-0.3253140468
+12,2,72.4,4.4,0,0,Trees (time),3,0.4146859532,True,Random rows,0.4146859532
+13,2,72.4,4.4,0.27,1.72,Trees (time),3,3.10620536,True,Random rows,1.38620536
+43,4,72.7,4.4,11.98,4.19,Trees (time),3,3.725141848,True,Random rows,-0.4648581523
+66,6,80,4,23.85,0.92,Trees (time),3,1.525780737,True,Random rows,0.6057807366
+71,7,64.6,4.95,2.02,6.58,Trees (time),3,7.8841517,True,Random rows,1.3041517
+96,9,86.4,3.1,7.17,4.24,Trees (time),3,5.922380571,True,Random rows,1.682380571
+97,9,86.4,3.1,8.8,4.11,Trees (time),3,5.088729801,True,Random rows,0.9787298008
+109,10,58.2,5.5,12.1,5.68,Trees (time),3,3.589718038,True,Random rows,-2.090281962
+127,12,60.5,5.3,3.52,9.75,Trees (time),3,7.19537077,True,Random rows,-2.55462923
+128,12,60.5,5.3,5.07,8.57,Trees (time),3,7.055815554,True,Random rows,-1.514184446
+1,1,79.6,4.02,0,0.74,Trees (all),3,0.5659126984,True,Random rows,-0.1740873016
+12,2,72.4,4.4,0,0,Trees (all),3,0.4787542857,True,Random rows,0.4787542857
+13,2,72.4,4.4,0.27,1.72,Trees (all),3,3.597844719,True,Random rows,1.877844719
+43,4,72.7,4.4,11.98,4.19,Trees (all),3,3.436729365,True,Random rows,-0.7532706349
+66,6,80,4,23.85,0.92,Trees (all),3,1.898306734,True,Random rows,0.978306734
+71,7,64.6,4.95,2.02,6.58,Trees (all),3,7.132534998,True,Random rows,0.5525349976
+96,9,86.4,3.1,7.17,4.24,Trees (all),3,5.598334853,True,Random rows,1.358334853
+97,9,86.4,3.1,8.8,4.11,Trees (all),3,5.088654594,True,Random rows,0.9786545936
+109,10,58.2,5.5,12.1,5.68,Trees (all),3,4.364264524,True,Random rows,-1.315735476
+127,12,60.5,5.3,3.52,9.75,Trees (all),3,8.301800462,True,Random rows,-1.448199538
+128,12,60.5,5.3,5.07,8.57,Trees (all),3,7.868830159,True,Random rows,-0.7011698413
+16,2,72.4,4.4,1.92,8.33,Mean,4,4.98677686,True,Random rows,-3.34322314
+23,3,70.5,4.53,0,0,Mean,4,4.98677686,True,Random rows,4.98677686
+25,3,70.5,4.53,0.58,6.9,Mean,4,4.98677686,True,Random rows,-1.91322314
+46,5,54.6,5.86,0.3,2.02,Mean,4,4.98677686,True,Random rows,2.96677686
+52,5,54.6,5.86,7.02,7.09,Mean,4,4.98677686,True,Random rows,-2.10322314
+67,7,64.6,4.95,0,0.15,Mean,4,4.98677686,True,Random rows,4.83677686
+69,7,64.6,4.95,0.5,2.35,Mean,4,4.98677686,True,Random rows,2.63677686
+79,8,70.5,4.53,0.25,3.05,Mean,4,4.98677686,True,Random rows,1.93677686
+81,8,70.5,4.53,0.98,7.31,Mean,4,4.98677686,True,Random rows,-2.32322314
+90,9,86.4,3.1,0.3,7.37,Mean,4,4.98677686,True,Random rows,-2.38322314
+115,11,65,4.92,1.98,6.81,Mean,4,4.98677686,True,Random rows,-1.82322314
+16,2,72.4,4.4,1.92,8.33,Time spline,4,8.36104011,True,Random rows,0.03104011031
+23,3,70.5,4.53,0,0,Time spline,4,0.08141307508,True,Random rows,0.08141307508
+25,3,70.5,4.53,0.58,6.9,Time spline,4,5.462099161,True,Random rows,-1.437900839
+46,5,54.6,5.86,0.3,2.02,Time spline,4,3.010154468,True,Random rows,0.9901544676
+52,5,54.6,5.86,7.02,7.09,Time spline,4,5.823707897,True,Random rows,-1.266292103
+67,7,64.6,4.95,0,0.15,Time spline,4,0.08141307508,True,Random rows,-0.06858692492
+69,7,64.6,4.95,0.5,2.35,Time spline,4,4.828409198,True,Random rows,2.478409198
+79,8,70.5,4.53,0.25,3.05,Time spline,4,2.523525356,True,Random rows,-0.5264746443
+81,8,70.5,4.53,0.98,7.31,Time spline,4,7.618466211,True,Random rows,0.3084662112
+90,9,86.4,3.1,0.3,7.37,Time spline,4,3.010154468,True,Random rows,-4.359845532
+115,11,65,4.92,1.98,6.81,Time spline,4,8.314425397,True,Random rows,1.504425397
+16,2,72.4,4.4,1.92,8.33,Trees (time),4,7.813745041,True,Random rows,-0.5162549592
+23,3,70.5,4.53,0,0,Trees (time),4,0.5025840941,True,Random rows,0.5025840941
+25,3,70.5,4.53,0.58,6.9,Trees (time),4,5.125482792,True,Random rows,-1.774517208
+46,5,54.6,5.86,0.3,2.02,Trees (time),4,2.782783927,True,Random rows,0.7627839274
+52,5,54.6,5.86,7.02,7.09,Trees (time),4,5.57263783,True,Random rows,-1.51736217
+67,7,64.6,4.95,0,0.15,Trees (time),4,0.5025840941,True,Random rows,0.3525840941
+69,7,64.6,4.95,0.5,2.35,Trees (time),4,5.233612066,True,Random rows,2.883612066
+79,8,70.5,4.53,0.25,3.05,Trees (time),4,2.70088112,True,Random rows,-0.3491188798
+81,8,70.5,4.53,0.98,7.31,Trees (time),4,7.722959629,True,Random rows,0.4129596287
+90,9,86.4,3.1,0.3,7.37,Trees (time),4,2.782783927,True,Random rows,-4.587216073
+115,11,65,4.92,1.98,6.81,Trees (time),4,7.808798677,True,Random rows,0.9987986772
+16,2,72.4,4.4,1.92,8.33,Trees (all),4,7.884722063,True,Random rows,-0.4452779365
+23,3,70.5,4.53,0,0,Trees (all),4,0.1174962629,True,Random rows,0.1174962629
+25,3,70.5,4.53,0.58,6.9,Trees (all),4,5.375968254,True,Random rows,-1.524031746
+46,5,54.6,5.86,0.3,2.02,Trees (all),4,3.714447903,True,Random rows,1.694447903
+52,5,54.6,5.86,7.02,7.09,Trees (all),4,7.137348254,True,Random rows,0.04734825397
+67,7,64.6,4.95,0,0.15,Trees (all),4,0.2486922946,True,Random rows,0.09869229463
+69,7,64.6,4.95,0.5,2.35,Trees (all),4,5.353544286,True,Random rows,3.003544286
+79,8,70.5,4.53,0.25,3.05,Trees (all),4,2.81365584,True,Random rows,-0.2363441604
+81,8,70.5,4.53,0.98,7.31,Trees (all),4,7.885806243,True,Random rows,0.5758062434
+90,9,86.4,3.1,0.3,7.37,Trees (all),4,2.712358485,True,Random rows,-4.657641515
+115,11,65,4.92,1.98,6.81,Trees (all),4,7.159169365,True,Random rows,0.3491693651
+10,1,79.6,4.02,12.12,5.94,Mean,5,5.030165289,True,Random rows,-0.9098347107
+26,3,70.5,4.53,1.02,8.2,Mean,5,5.030165289,True,Random rows,-3.169834711
+29,3,70.5,4.53,5.08,6.2,Mean,5,5.030165289,True,Random rows,-1.169834711
+31,3,70.5,4.53,9,4.9,Mean,5,5.030165289,True,Random rows,0.1301652893
+34,4,72.7,4.4,0,0,Mean,5,5.030165289,True,Random rows,5.030165289
+68,7,64.6,4.95,0.25,0.85,Mean,5,5.030165289,True,Random rows,4.180165289
+86,8,70.5,4.53,9.07,4.57,Mean,5,5.030165289,True,Random rows,0.4601652893
+94,9,86.4,3.1,3.53,5.66,Mean,5,5.030165289,True,Random rows,-0.6298347107
+95,9,86.4,3.1,5.02,5.67,Mean,5,5.030165289,True,Random rows,-0.6398347107
+101,10,58.2,5.5,0.37,2.89,Mean,5,5.030165289,True,Random rows,2.140165289
+123,12,60.5,5.3,0.25,1.25,Mean,5,5.030165289,True,Random rows,3.780165289
+10,1,79.6,4.02,12.12,5.94,Time spline,5,3.713949357,True,Random rows,-2.226050643
+26,3,70.5,4.53,1.02,8.2,Time spline,5,7.580892599,True,Random rows,-0.6191074014
+29,3,70.5,4.53,5.08,6.2,Time spline,5,6.813707917,True,Random rows,0.6137079168
+31,3,70.5,4.53,9,4.9,Time spline,5,5.003101784,True,Random rows,0.1031017838
+34,4,72.7,4.4,0,0,Time spline,5,0.1263756168,True,Random rows,0.1263756168
+68,7,64.6,4.95,0.25,0.85,Time spline,5,3.037095522,True,Random rows,2.187095522
+86,8,70.5,4.53,9.07,4.57,Time spline,5,4.971435623,True,Random rows,0.4014356228
+94,9,86.4,3.1,3.53,5.66,Time spline,5,7.470440878,True,Random rows,1.810440878
+95,9,86.4,3.1,5.02,5.67,Time spline,5,6.839796178,True,Random rows,1.169796178
+101,10,58.2,5.5,0.37,2.89,Time spline,5,4.132320356,True,Random rows,1.242320356
+123,12,60.5,5.3,0.25,1.25,Time spline,5,3.037095522,True,Random rows,1.787095522
+10,1,79.6,4.02,12.12,5.94,Trees (time),5,3.707068793,True,Random rows,-2.232931207
+26,3,70.5,4.53,1.02,8.2,Trees (time),5,6.801021569,True,Random rows,-1.398978431
+29,3,70.5,4.53,5.08,6.2,Trees (time),5,7.505097196,True,Random rows,1.305097196
+31,3,70.5,4.53,9,4.9,Trees (time),5,5.041327887,True,Random rows,0.1413278871
+34,4,72.7,4.4,0,0,Trees (time),5,0.5861213316,True,Random rows,0.5861213316
+68,7,64.6,4.95,0.25,0.85,Trees (time),5,3.508574314,True,Random rows,2.658574314
+86,8,70.5,4.53,9.07,4.57,Trees (time),5,5.220664713,True,Random rows,0.6506647125
+94,9,86.4,3.1,3.53,5.66,Trees (time),5,7.704416067,True,Random rows,2.044416067
+95,9,86.4,3.1,5.02,5.67,Trees (time),5,6.649980899,True,Random rows,0.9799808993
+101,10,58.2,5.5,0.37,2.89,Trees (time),5,3.911742809,True,Random rows,1.021742809
+123,12,60.5,5.3,0.25,1.25,Trees (time),5,3.508574314,True,Random rows,2.258574314
+10,1,79.6,4.02,12.12,5.94,Trees (all),5,3.186263276,True,Random rows,-2.753736724
+26,3,70.5,4.53,1.02,8.2,Trees (all),5,7.341619108,True,Random rows,-0.8583808923
+29,3,70.5,4.53,5.08,6.2,Trees (all),5,6.472877778,True,Random rows,0.2728777778
+31,3,70.5,4.53,9,4.9,Trees (all),5,4.73984746,True,Random rows,-0.1601525397
+34,4,72.7,4.4,0,0,Trees (all),5,0.1984057744,True,Random rows,0.1984057744
+68,7,64.6,4.95,0.25,0.85,Trees (all),5,3.646428413,True,Random rows,2.796428413
+86,8,70.5,4.53,9.07,4.57,Trees (all),5,4.767999048,True,Random rows,0.1979990476
+94,9,86.4,3.1,3.53,5.66,Trees (all),5,6.593604021,True,Random rows,0.9336040212
+95,9,86.4,3.1,5.02,5.67,Trees (all),5,6.105802778,True,Random rows,0.4358027778
+101,10,58.2,5.5,0.37,2.89,Trees (all),5,3.462688175,True,Random rows,0.5726881746
+123,12,60.5,5.3,0.25,1.25,Trees (all),5,3.178224286,True,Random rows,1.928224286
+6,1,79.6,4.02,3.82,8.58,Mean,6,4.968595041,True,Random rows,-3.611404959
+17,2,72.4,4.4,3.5,6.85,Mean,6,4.968595041,True,Random rows,-1.881404959
+35,4,72.7,4.4,0.35,1.89,Mean,6,4.968595041,True,Random rows,3.078595041
+36,4,72.7,4.4,0.6,4.6,Mean,6,4.968595041,True,Random rows,0.3685950413
+40,4,72.7,4.4,5.02,6.88,Mean,6,4.968595041,True,Random rows,-1.911404959
+50,5,54.6,5.86,3.5,8.74,Mean,6,4.968595041,True,Random rows,-3.771404959
+54,5,54.6,5.86,12,4.37,Mean,6,4.968595041,True,Random rows,0.5985950413
+70,7,64.6,4.95,1.02,5.02,Mean,6,4.968595041,True,Random rows,-0.05140495868
+78,8,70.5,4.53,0,0,Mean,6,4.968595041,True,Random rows,4.968595041
+120,11,65,4.92,12.12,2.69,Mean,6,4.968595041,True,Random rows,2.278595041
+124,12,60.5,5.3,0.5,3.96,Mean,6,4.968595041,True,Random rows,1.008595041
+6,1,79.6,4.02,3.82,8.58,Time spline,6,6.998510259,True,Random rows,-1.581489741
+17,2,72.4,4.4,3.5,6.85,Time spline,6,7.130703732,True,Random rows,0.280703732
+35,4,72.7,4.4,0.35,1.89,Time spline,6,3.832241531,True,Random rows,1.942241531
+36,4,72.7,4.4,0.6,4.6,Time spline,6,5.932506461,True,Random rows,1.332506461
+40,4,72.7,4.4,5.02,6.88,Time spline,6,6.606929064,True,Random rows,-0.2730709361
+50,5,54.6,5.86,3.5,8.74,Time spline,6,7.130703732,True,Random rows,-1.609296268
+54,5,54.6,5.86,12,4.37,Time spline,6,3.93217255,True,Random rows,-0.4378274499
+70,7,64.6,4.95,1.02,5.02,Time spline,6,7.931368859,True,Random rows,2.911368859
+78,8,70.5,4.53,0,0,Time spline,6,0.09827878695,True,Random rows,0.09827878695
+120,11,65,4.92,12.12,2.69,Time spline,6,3.889471913,True,Random rows,1.199471913
+124,12,60.5,5.3,0.5,3.96,Time spline,6,5.176983526,True,Random rows,1.216983526
+6,1,79.6,4.02,3.82,8.58,Trees (time),6,6.722340536,True,Random rows,-1.857659464
+17,2,72.4,4.4,3.5,6.85,Trees (time),6,7.388153954,True,Random rows,0.538153954
+35,4,72.7,4.4,0.35,1.89,Trees (time),6,3.924394368,True,Random rows,2.034394368
+36,4,72.7,4.4,0.6,4.6,Trees (time),6,5.674483373,True,Random rows,1.074483373
+40,4,72.7,4.4,5.02,6.88,Trees (time),6,6.271388733,True,Random rows,-0.6086112673
+50,5,54.6,5.86,3.5,8.74,Trees (time),6,7.388153954,True,Random rows,-1.351846046
+54,5,54.6,5.86,12,4.37,Trees (time),6,3.895275173,True,Random rows,-0.4747248266
+70,7,64.6,4.95,1.02,5.02,Trees (time),6,7.564898655,True,Random rows,2.544898655
+78,8,70.5,4.53,0,0,Trees (time),6,0.5386600736,True,Random rows,0.5386600736
+120,11,65,4.92,12.12,2.69,Trees (time),6,4.161771364,True,Random rows,1.471771364
+124,12,60.5,5.3,0.5,3.96,Trees (time),6,4.899977172,True,Random rows,0.9399771721
+6,1,79.6,4.02,3.82,8.58,Trees (all),6,6.446758069,True,Random rows,-2.133241931
+17,2,72.4,4.4,3.5,6.85,Trees (all),6,7.143795185,True,Random rows,0.2937951852
+35,4,72.7,4.4,0.35,1.89,Trees (all),6,3.930735859,True,Random rows,2.040735859
+36,4,72.7,4.4,0.6,4.6,Trees (all),6,6.223481852,True,Random rows,1.623481852
+40,4,72.7,4.4,5.02,6.88,Trees (all),6,5.993408482,True,Random rows,-0.8865915176
+50,5,54.6,5.86,3.5,8.74,Trees (all),6,9.300422672,True,Random rows,0.560422672
+54,5,54.6,5.86,12,4.37,Trees (all),6,5.144553704,True,Random rows,0.7745537037
+70,7,64.6,4.95,1.02,5.02,Trees (all),6,7.236296402,True,Random rows,2.216296402
+78,8,70.5,4.53,0,0,Trees (all),6,0.1490782612,True,Random rows,0.1490782612
+120,11,65,4.92,12.12,2.69,Trees (all),6,3.908294339,True,Random rows,1.218294339
+124,12,60.5,5.3,0.5,3.96,Trees (all),6,4.436037725,True,Random rows,0.4760377249
+4,1,79.6,4.02,1.12,10.5,Mean,7,4.821322314,True,Random rows,-5.678677686
+8,1,79.6,4.02,7.03,7.47,Mean,7,4.821322314,True,Random rows,-2.648677686
+9,1,79.6,4.02,9.05,6.89,Mean,7,4.821322314,True,Random rows,-2.068677686
+14,2,72.4,4.4,0.52,7.91,Mean,7,4.821322314,True,Random rows,-3.088677686
+18,2,72.4,4.4,5.02,6.08,Mean,7,4.821322314,True,Random rows,-1.258677686
+39,4,72.7,4.4,3.5,7.54,Mean,7,4.821322314,True,Random rows,-2.718677686
+44,4,72.7,4.4,24.65,1.15,Mean,7,4.821322314,True,Random rows,3.671322314
+74,7,64.6,4.95,6.98,5.25,Mean,7,4.821322314,True,Random rows,-0.428677686
+106,10,58.2,5.5,5.05,9.18,Mean,7,4.821322314,True,Random rows,-4.358677686
+112,11,65,4.92,0.25,4.86,Mean,7,4.821322314,True,Random rows,-0.03867768595
+131,12,60.5,5.3,12.05,4.57,Mean,7,4.821322314,True,Random rows,0.251322314
+4,1,79.6,4.02,1.12,10.5,Time spline,7,7.762243522,True,Random rows,-2.737756478
+8,1,79.6,4.02,7.03,7.47,Time spline,7,5.701086945,True,Random rows,-1.768913055
+9,1,79.6,4.02,9.05,6.89,Time spline,7,4.894818312,True,Random rows,-1.995181688
+14,2,72.4,4.4,0.52,7.91,Time spline,7,4.874074554,True,Random rows,-3.035925446
+18,2,72.4,4.4,5.02,6.08,Time spline,7,6.574284495,True,Random rows,0.4942844954
+39,4,72.7,4.4,3.5,7.54,Time spline,7,7.300696227,True,Random rows,-0.2393037726
+44,4,72.7,4.4,24.65,1.15,Time spline,7,1.450502025,True,Random rows,0.3005020248
+74,7,64.6,4.95,6.98,5.25,Time spline,7,5.721873113,True,Random rows,0.4718731133
+106,10,58.2,5.5,5.05,9.18,Time spline,7,6.560641274,True,Random rows,-2.619358726
+112,11,65,4.92,0.25,4.86,Time spline,7,2.476797296,True,Random rows,-2.383202704
+131,12,60.5,5.3,12.05,4.57,Time spline,7,3.805562337,True,Random rows,-0.7644376625
+4,1,79.6,4.02,1.12,10.5,Trees (time),7,7.363110063,True,Random rows,-3.136889937
+8,1,79.6,4.02,7.03,7.47,Trees (time),7,5.413311999,True,Random rows,-2.056688001
+9,1,79.6,4.02,9.05,6.89,Trees (time),7,4.915813357,True,Random rows,-1.974186643
+14,2,72.4,4.4,0.52,7.91,Trees (time),7,4.562979111,True,Random rows,-3.347020889
+18,2,72.4,4.4,5.02,6.08,Trees (time),7,6.391512514,True,Random rows,0.3115125142
+39,4,72.7,4.4,3.5,7.54,Trees (time),7,7.523869831,True,Random rows,-0.01613016947
+44,4,72.7,4.4,24.65,1.15,Trees (time),7,1.745688533,True,Random rows,0.5956885329
+74,7,64.6,4.95,6.98,5.25,Trees (time),7,5.561922605,True,Random rows,0.3119226053
+106,10,58.2,5.5,5.05,9.18,Trees (time),7,6.728275213,True,Random rows,-2.451724787
+112,11,65,4.92,0.25,4.86,Trees (time),7,2.362699354,True,Random rows,-2.497300646
+131,12,60.5,5.3,12.05,4.57,Trees (time),7,3.847002781,True,Random rows,-0.7229972189
+4,1,79.6,4.02,1.12,10.5,Trees (all),7,7.288182684,True,Random rows,-3.211817316
+8,1,79.6,4.02,7.03,7.47,Trees (all),7,4.749536349,True,Random rows,-2.720463651
+9,1,79.6,4.02,9.05,6.89,Trees (all),7,4.136834105,True,Random rows,-2.753165895
+14,2,72.4,4.4,0.52,7.91,Trees (all),7,4.357842593,True,Random rows,-3.552157407
+18,2,72.4,4.4,5.02,6.08,Trees (all),7,6.335989495,True,Random rows,0.2559894949
+39,4,72.7,4.4,3.5,7.54,Trees (all),7,6.972884074,True,Random rows,-0.5671159259
+44,4,72.7,4.4,24.65,1.15,Trees (all),7,1.437307828,True,Random rows,0.2873078283
+74,7,64.6,4.95,6.98,5.25,Trees (all),7,4.94417172,True,Random rows,-0.3058282804
+106,10,58.2,5.5,5.05,9.18,Trees (all),7,8.061785051,True,Random rows,-1.118214949
+112,11,65,4.92,0.25,4.86,Trees (all),7,1.933745,True,Random rows,-2.926255
+131,12,60.5,5.3,12.05,4.57,Trees (all),7,4.467369495,True,Random rows,-0.1026305051
+7,1,79.6,4.02,5.1,8.36,Mean,8,4.864958678,True,Random rows,-3.495041322
+47,5,54.6,5.86,0.52,5.63,Mean,8,4.864958678,True,Random rows,-0.7650413223
+51,5,54.6,5.86,5.02,7.56,Mean,8,4.864958678,True,Random rows,-2.695041322
+55,5,54.6,5.86,24.35,1.57,Mean,8,4.864958678,True,Random rows,3.294958678
+73,7,64.6,4.95,5,6.66,Mean,8,4.864958678,True,Random rows,-1.795041322
+85,8,70.5,4.53,7.15,4.73,Mean,8,4.864958678,True,Random rows,0.1349586777
+98,9,86.4,3.1,11.6,3.16,Mean,8,4.864958678,True,Random rows,1.704958678
+105,10,58.2,5.5,3.55,10.21,Mean,8,4.864958678,True,Random rows,-5.345041322
+110,10,58.2,5.5,23.7,2.42,Mean,8,4.864958678,True,Random rows,2.444958678
+114,11,65,4.92,0.98,8,Mean,8,4.864958678,True,Random rows,-3.135041322
+125,12,60.5,5.3,1,7.82,Mean,8,4.864958678,True,Random rows,-2.955041322
+7,1,79.6,4.02,5.1,8.36,Time spline,8,6.521495429,True,Random rows,-1.838504571
+47,5,54.6,5.86,0.52,5.63,Time spline,8,5.100604366,True,Random rows,-0.5293956335
+51,5,54.6,5.86,5.02,7.56,Time spline,8,6.549165781,True,Random rows,-1.010834219
+55,5,54.6,5.86,24.35,1.57,Time spline,8,1.305407081,True,Random rows,-0.2645929191
+73,7,64.6,4.95,5,6.66,Time spline,8,6.556063284,True,Random rows,-0.1039367165
+85,8,70.5,4.53,7.15,4.73,Time spline,8,5.778119001,True,Random rows,1.048119001
+98,9,86.4,3.1,11.6,3.16,Time spline,8,4.126922653,True,Random rows,0.9669226532
+105,10,58.2,5.5,3.55,10.21,Time spline,8,7.098059217,True,Random rows,-3.111940783
+110,10,58.2,5.5,23.7,2.42,Time spline,8,1.329902614,True,Random rows,-1.090097386
+114,11,65,4.92,0.98,8,Time spline,8,7.558173361,True,Random rows,-0.4418266385
+125,12,60.5,5.3,1,7.82,Time spline,8,7.620547128,True,Random rows,-0.199452872
+7,1,79.6,4.02,5.1,8.36,Trees (time),8,6.869242301,True,Random rows,-1.490757699
+47,5,54.6,5.86,0.52,5.63,Trees (time),8,5.084365451,True,Random rows,-0.5456345493
+51,5,54.6,5.86,5.02,7.56,Trees (time),8,6.252529992,True,Random rows,-1.307470008
+55,5,54.6,5.86,24.35,1.57,Trees (time),8,1.458774295,True,Random rows,-0.1112257052
+73,7,64.6,4.95,5,6.66,Trees (time),8,6.271819622,True,Random rows,-0.388180378
+85,8,70.5,4.53,7.15,4.73,Trees (time),8,5.857243358,True,Random rows,1.127243358
+98,9,86.4,3.1,11.6,3.16,Trees (time),8,4.127646052,True,Random rows,0.9676460515
+105,10,58.2,5.5,3.55,10.21,Trees (time),8,6.986062758,True,Random rows,-3.223937242
+110,10,58.2,5.5,23.7,2.42,Trees (time),8,1.261735988,True,Random rows,-1.158264012
+114,11,65,4.92,0.98,8,Trees (time),8,7.734842952,True,Random rows,-0.2651570481
+125,12,60.5,5.3,1,7.82,Trees (time),8,7.950149746,True,Random rows,0.130149746
+7,1,79.6,4.02,5.1,8.36,Trees (all),8,6.002806984,True,Random rows,-2.357193016
+47,5,54.6,5.86,0.52,5.63,Trees (all),8,4.628682583,True,Random rows,-1.001317417
+51,5,54.6,5.86,5.02,7.56,Trees (all),8,8.306527937,True,Random rows,0.7465279365
+55,5,54.6,5.86,24.35,1.57,Trees (all),8,1.688871667,True,Random rows,0.1188716667
+73,7,64.6,4.95,5,6.66,Trees (all),8,5.953893333,True,Random rows,-0.7061066667
+85,8,70.5,4.53,7.15,4.73,Trees (all),8,5.383525248,True,Random rows,0.6535252477
+98,9,86.4,3.1,11.6,3.16,Trees (all),8,4.252538361,True,Random rows,1.092538361
+105,10,58.2,5.5,3.55,10.21,Trees (all),8,8.525384194,True,Random rows,-1.684615806
+110,10,58.2,5.5,23.7,2.42,Trees (all),8,1.546194021,True,Random rows,-0.8738059788
+114,11,65,4.92,0.98,8,Trees (all),8,6.768363903,True,Random rows,-1.231636097
+125,12,60.5,5.3,1,7.82,Trees (all),8,7.396877713,True,Random rows,-0.4231222872
+42,4,72.7,4.4,9.02,5.33,Mean,9,4.878512397,True,Random rows,-0.4514876033
+49,5,54.6,5.86,2.02,9.33,Mean,9,4.878512397,True,Random rows,-4.451487603
+59,6,80,4,1.15,6.44,Mean,9,4.878512397,True,Random rows,-1.561487603
+62,6,80,4,5,4.94,Mean,9,4.878512397,True,Random rows,-0.06148760331
+80,8,70.5,4.53,0.52,3.05,Mean,9,4.878512397,True,Random rows,1.828512397
+89,9,86.4,3.1,0,0,Mean,9,4.878512397,True,Random rows,4.878512397
+91,9,86.4,3.1,0.63,9.03,Mean,9,4.878512397,True,Random rows,-4.151487603
+92,9,86.4,3.1,1.05,7.14,Mean,9,4.878512397,True,Random rows,-2.261487603
+113,11,65,4.92,0.5,7.24,Mean,9,4.878512397,True,Random rows,-2.361487603
+116,11,65,4.92,3.6,5.87,Mean,9,4.878512397,True,Random rows,-0.9914876033
+130,12,60.5,5.3,9.03,6.11,Mean,9,4.878512397,True,Random rows,-1.231487603
+42,4,72.7,4.4,9.02,5.33,Time spline,9,5.017306235,True,Random rows,-0.3126937651
+49,5,54.6,5.86,2.02,9.33,Time spline,9,8.197213577,True,Random rows,-1.132786423
+59,6,80,4,1.15,6.44,Time spline,9,7.968031368,True,Random rows,1.528031368
+62,6,80,4,5,4.94,Time spline,9,6.781881228,True,Random rows,1.841881228
+80,8,70.5,4.53,0.52,3.05,Time spline,9,5.022432183,True,Random rows,1.972432183
+89,9,86.4,3.1,0,0,Time spline,9,0.1164792146,True,Random rows,0.1164792146
+91,9,86.4,3.1,0.63,9.03,Time spline,9,5.806474784,True,Random rows,-3.223525216
+92,9,86.4,3.1,1.05,7.14,Time spline,9,7.721989851,True,Random rows,0.581989851
+113,11,65,4.92,0.5,7.24,Time spline,9,4.865461369,True,Random rows,-2.374538631
+116,11,65,4.92,3.6,5.87,Time spline,9,7.368819827,True,Random rows,1.498819827
+130,12,60.5,5.3,9.03,6.11,Time spline,9,5.012972767,True,Random rows,-1.097027233
+42,4,72.7,4.4,9.02,5.33,Trees (time),9,4.925508871,True,Random rows,-0.404491129
+49,5,54.6,5.86,2.02,9.33,Trees (time),9,7.612575196,True,Random rows,-1.717424804
+59,6,80,4,1.15,6.44,Trees (time),9,8.443183341,True,Random rows,2.003183341
+62,6,80,4,5,4.94,Trees (time),9,6.623055841,True,Random rows,1.683055841
+80,8,70.5,4.53,0.52,3.05,Trees (time),9,5.518533121,True,Random rows,2.468533121
+89,9,86.4,3.1,0,0,Trees (time),9,0.4694263392,True,Random rows,0.4694263392
+91,9,86.4,3.1,0.63,9.03,Trees (time),9,5.081644787,True,Random rows,-3.948355213
+92,9,86.4,3.1,1.05,7.14,Trees (time),9,7.947738071,True,Random rows,0.8077380714
+113,11,65,4.92,0.5,7.24,Trees (time),9,4.041790264,True,Random rows,-3.198209736
+116,11,65,4.92,3.6,5.87,Trees (time),9,7.500506414,True,Random rows,1.630506414
+130,12,60.5,5.3,9.03,6.11,Trees (time),9,4.953096966,True,Random rows,-1.156903034
+42,4,72.7,4.4,9.02,5.33,Trees (all),9,4.76128754,True,Random rows,-0.5687124603
+49,5,54.6,5.86,2.02,9.33,Trees (all),9,8.494453333,True,Random rows,-0.8355466667
+59,6,80,4,1.15,6.44,Trees (all),9,8.497907532,True,Random rows,2.057907532
+62,6,80,4,5,4.94,Trees (all),9,6.603172417,True,Random rows,1.663172417
+80,8,70.5,4.53,0.52,3.05,Trees (all),9,5.776852729,True,Random rows,2.726852729
+89,9,86.4,3.1,0,0,Trees (all),9,0.8718475819,True,Random rows,0.8718475819
+91,9,86.4,3.1,0.63,9.03,Trees (all),9,5.214069951,True,Random rows,-3.815930049
+92,9,86.4,3.1,1.05,7.14,Trees (all),9,7.921879048,True,Random rows,0.7818790476
+113,11,65,4.92,0.5,7.24,Trees (all),9,4.055784395,True,Random rows,-3.184215605
+116,11,65,4.92,3.6,5.87,Trees (all),9,7.142509894,True,Random rows,1.272509894
+130,12,60.5,5.3,9.03,6.11,Trees (all),9,5.638577778,True,Random rows,-0.4714222222
+30,3,70.5,4.53,7.07,5.3,Mean,10,4.984958678,True,Random rows,-0.3150413223
+33,3,70.5,4.53,24.17,1.05,Mean,10,4.984958678,True,Random rows,3.934958678
+38,4,72.7,4.4,2.13,8.38,Mean,10,4.984958678,True,Random rows,-3.395041322
+58,6,80,4,0.58,3.08,Mean,10,4.984958678,True,Random rows,1.904958678
+60,6,80,4,2.03,6.32,Mean,10,4.984958678,True,Random rows,-1.335041322
+64,6,80,4,9.22,3.46,Mean,10,4.984958678,True,Random rows,1.524958678
+76,7,64.6,4.95,12.05,3.53,Mean,10,4.984958678,True,Random rows,1.454958678
+108,10,58.2,5.5,9.38,7.14,Mean,10,4.984958678,True,Random rows,-2.155041322
+111,11,65,4.92,0,0,Mean,10,4.984958678,True,Random rows,4.984958678
+119,11,65,4.92,9.03,3.62,Mean,10,4.984958678,True,Random rows,1.364958678
+126,12,60.5,5.3,2,9.72,Mean,10,4.984958678,True,Random rows,-4.735041322
+30,3,70.5,4.53,7.07,5.3,Time spline,10,5.914363424,True,Random rows,0.6143634244
+33,3,70.5,4.53,24.17,1.05,Time spline,10,1.460518981,True,Random rows,0.4105189812
+38,4,72.7,4.4,2.13,8.38,Time spline,10,8.067169186,True,Random rows,-0.3128308144
+58,6,80,4,0.58,3.08,Time spline,10,5.636059633,True,Random rows,2.556059633
+60,6,80,4,2.03,6.32,Time spline,10,8.142387332,True,Random rows,1.822387332
+64,6,80,4,9.22,3.46,Time spline,10,5.00627573,True,Random rows,1.54627573
+76,7,64.6,4.95,12.05,3.53,Time spline,10,3.909618133,True,Random rows,0.3796181328
+108,10,58.2,5.5,9.38,7.14,Time spline,10,4.940349994,True,Random rows,-2.199650006
+111,11,65,4.92,0,0,Time spline,10,0.1023979276,True,Random rows,0.1023979276
+119,11,65,4.92,9.03,3.62,Time spline,10,5.085129625,True,Random rows,1.465129625
+126,12,60.5,5.3,2,9.72,Time spline,10,8.165554791,True,Random rows,-1.554445209
+30,3,70.5,4.53,7.07,5.3,Trees (time),10,6.482310622,True,Random rows,1.182310622
+33,3,70.5,4.53,24.17,1.05,Trees (time),10,1.421457015,True,Random rows,0.3714570154
+38,4,72.7,4.4,2.13,8.38,Trees (time),10,7.637544566,True,Random rows,-0.7424554342
+58,6,80,4,0.58,3.08,Trees (time),10,5.766362549,True,Random rows,2.686362549
+60,6,80,4,2.03,6.32,Trees (time),10,7.650891691,True,Random rows,1.330891691
+64,6,80,4,9.22,3.46,Trees (time),10,5.223361989,True,Random rows,1.763361989
+76,7,64.6,4.95,12.05,3.53,Trees (time),10,3.984942919,True,Random rows,0.4549429187
+108,10,58.2,5.5,9.38,7.14,Trees (time),10,5.147686737,True,Random rows,-1.992313263
+111,11,65,4.92,0,0,Trees (time),10,0.5675276683,True,Random rows,0.5675276683
+119,11,65,4.92,9.03,3.62,Trees (time),10,5.280459048,True,Random rows,1.660459048
+126,12,60.5,5.3,2,9.72,Trees (time),10,7.597708614,True,Random rows,-2.122291386
+30,3,70.5,4.53,7.07,5.3,Trees (all),10,5.285861667,True,Random rows,-0.01413833333
+33,3,70.5,4.53,24.17,1.05,Trees (all),10,1.143465228,True,Random rows,0.09346522848
+38,4,72.7,4.4,2.13,8.38,Trees (all),10,8.088741217,True,Random rows,-0.2912587831
+58,6,80,4,0.58,3.08,Trees (all),10,6.595660498,True,Random rows,3.515660498
+60,6,80,4,2.03,6.32,Trees (all),10,7.981766032,True,Random rows,1.661766032
+64,6,80,4,9.22,3.46,Trees (all),10,5.454068829,True,Random rows,1.994068829
+76,7,64.6,4.95,12.05,3.53,Trees (all),10,3.637245635,True,Random rows,0.1072456349
+108,10,58.2,5.5,9.38,7.14,Trees (all),10,6.016168028,True,Random rows,-1.123831972
+111,11,65,4.92,0,0,Trees (all),10,0.5137853391,True,Random rows,0.5137853391
+119,11,65,4.92,9.03,3.62,Trees (all),10,5.074953042,True,Random rows,1.454953042
+126,12,60.5,5.3,2,9.72,Trees (all),10,7.749804392,True,Random rows,-1.970195608
+2,1,79.6,4.02,0.25,2.84,Mean,11,5.077520661,True,Random rows,2.237520661
+3,1,79.6,4.02,0.57,6.57,Mean,11,5.077520661,True,Random rows,-1.492479339
+22,2,72.4,4.4,24.3,0.9,Mean,11,5.077520661,True,Random rows,4.177520661
+24,3,70.5,4.53,0.27,4.4,Mean,11,5.077520661,True,Random rows,0.6775206612
+53,5,54.6,5.86,9.1,5.9,Mean,11,5.077520661,True,Random rows,-0.8224793388
+75,7,64.6,4.95,9,4.39,Mean,11,5.077520661,True,Random rows,0.6875206612
+88,8,70.5,4.53,24.12,1.25,Mean,11,5.077520661,True,Random rows,3.827520661
+100,10,58.2,5.5,0,0.24,Mean,11,5.077520661,True,Random rows,4.837520661
+104,10,58.2,5.5,2.05,7.83,Mean,11,5.077520661,True,Random rows,-2.752479339
+117,11,65,4.92,5.02,5.22,Mean,11,5.077520661,True,Random rows,-0.1424793388
+121,11,65,4.92,24.08,0.86,Mean,11,5.077520661,True,Random rows,4.217520661
+2,1,79.6,4.02,0.25,2.84,Time spline,11,2.531440209,True,Random rows,-0.3085597912
+3,1,79.6,4.02,0.57,6.57,Time spline,11,5.384306406,True,Random rows,-1.185693594
+22,2,72.4,4.4,24.3,0.9,Time spline,11,1.568174198,True,Random rows,0.6681741977
+24,3,70.5,4.53,0.27,4.4,Time spline,11,2.72857678,True,Random rows,-1.67142322
+53,5,54.6,5.86,9.1,5.9,Time spline,11,5.008173556,True,Random rows,-0.8918264441
+75,7,64.6,4.95,9,4.39,Time spline,11,5.050937957,True,Random rows,0.6609379566
+88,8,70.5,4.53,24.12,1.25,Time spline,11,1.567956253,True,Random rows,0.3179562528
+100,10,58.2,5.5,0,0.24,Time spline,11,0.0818423602,True,Random rows,-0.1581576398
+104,10,58.2,5.5,2.05,7.83,Time spline,11,8.155379076,True,Random rows,0.3253790761
+117,11,65,4.92,5.02,5.22,Time spline,11,6.756971193,True,Random rows,1.536971193
+121,11,65,4.92,24.08,0.86,Time spline,11,1.568058469,True,Random rows,0.7080584691
+2,1,79.6,4.02,0.25,2.84,Trees (time),11,2.773734791,True,Random rows,-0.06626520921
+3,1,79.6,4.02,0.57,6.57,Trees (time),11,5.086705797,True,Random rows,-1.483294203
+22,2,72.4,4.4,24.3,0.9,Trees (time),11,1.614332593,True,Random rows,0.7143325926
+24,3,70.5,4.53,0.27,4.4,Trees (time),11,2.178117258,True,Random rows,-2.221882742
+53,5,54.6,5.86,9.1,5.9,Trees (time),11,5.14511137,True,Random rows,-0.7548886303
+75,7,64.6,4.95,9,4.39,Trees (time),11,5.024351052,True,Random rows,0.6343510522
+88,8,70.5,4.53,24.12,1.25,Trees (time),11,1.452938942,True,Random rows,0.2029389418
+100,10,58.2,5.5,0,0.24,Trees (time),11,0.4660668482,True,Random rows,0.2260668482
+104,10,58.2,5.5,2.05,7.83,Trees (time),11,7.693884626,True,Random rows,-0.1361153745
+117,11,65,4.92,5.02,5.22,Trees (time),11,6.655811306,True,Random rows,1.435811306
+121,11,65,4.92,24.08,0.86,Trees (time),11,1.477180212,True,Random rows,0.6171802116
+2,1,79.6,4.02,0.25,2.84,Trees (all),11,2.973326958,True,Random rows,0.1333269577
+3,1,79.6,4.02,0.57,6.57,Trees (all),11,5.338418523,True,Random rows,-1.231581477
+22,2,72.4,4.4,24.3,0.9,Trees (all),11,1.36251254,True,Random rows,0.4625125397
+24,3,70.5,4.53,0.27,4.4,Trees (all),11,2.198533307,True,Random rows,-2.201466693
+53,5,54.6,5.86,9.1,5.9,Trees (all),11,6.476005159,True,Random rows,0.5760051587
+75,7,64.6,4.95,9,4.39,Trees (all),11,4.816792646,True,Random rows,0.4267926455
+88,8,70.5,4.53,24.12,1.25,Trees (all),11,1.191980952,True,Random rows,-0.05801904762
+100,10,58.2,5.5,0,0.24,Trees (all),11,0.8305716234,True,Random rows,0.5905716234
+104,10,58.2,5.5,2.05,7.83,Trees (all),11,8.46406241,True,Random rows,0.6340624098
+117,11,65,4.92,5.02,5.22,Trees (all),11,6.346877063,True,Random rows,1.126877063
+121,11,65,4.92,24.08,0.86,Trees (all),11,1.258106508,True,Random rows,0.3981065079
+15,2,72.4,4.4,1,8.31,Mean,12,4.953057851,True,Random rows,-3.356942149
+21,2,72.4,4.4,12,3.01,Mean,12,4.953057851,True,Random rows,1.943057851
+61,6,80,4,3.57,5.53,Mean,12,4.953057851,True,Random rows,-0.5769421488
+72,7,64.6,4.95,3.48,7.09,Mean,12,4.953057851,True,Random rows,-2.136942149
+83,8,70.5,4.53,3.53,6.59,Mean,12,4.953057851,True,Random rows,-1.636942149
+87,8,70.5,4.53,12.1,3,Mean,12,4.953057851,True,Random rows,1.953057851
+93,9,86.4,3.1,2.02,6.33,Mean,12,4.953057851,True,Random rows,-1.376942149
+103,10,58.2,5.5,1.02,6.41,Mean,12,4.953057851,True,Random rows,-1.456942149
+107,10,58.2,5.5,7.08,8.02,Mean,12,4.953057851,True,Random rows,-3.066942149
+122,12,60.5,5.3,0,0,Mean,12,4.953057851,True,Random rows,4.953057851
+132,12,60.5,5.3,24.15,1.17,Mean,12,4.953057851,True,Random rows,3.783057851
+15,2,72.4,4.4,1,8.31,Time spline,12,7.627598015,True,Random rows,-0.6824019853
+21,2,72.4,4.4,12,3.01,Time spline,12,4.037872102,True,Random rows,1.027872102
+61,6,80,4,3.57,5.53,Time spline,12,7.519257085,True,Random rows,1.989257085
+72,7,64.6,4.95,3.48,7.09,Time spline,12,7.573899923,True,Random rows,0.4838999234
+83,8,70.5,4.53,3.53,6.59,Time spline,12,7.543552699,True,Random rows,0.9535526988
+87,8,70.5,4.53,12.1,3,Time spline,12,4.005340715,True,Random rows,1.005340715
+93,9,86.4,3.1,2.02,6.33,Time spline,12,8.408462203,True,Random rows,2.078462203
+103,10,58.2,5.5,1.02,6.41,Time spline,12,7.691336625,True,Random rows,1.281336625
+107,10,58.2,5.5,7.08,8.02,Time spline,12,5.725764328,True,Random rows,-2.294235672
+122,12,60.5,5.3,0,0,Time spline,12,0.1068122941,True,Random rows,0.1068122941
+132,12,60.5,5.3,24.15,1.17,Time spline,12,1.456989258,True,Random rows,0.2869892577
+15,2,72.4,4.4,1,8.31,Trees (time),12,8.517993986,True,Random rows,0.2079939857
+21,2,72.4,4.4,12,3.01,Trees (time),12,4.09634547,True,Random rows,1.08634547
+61,6,80,4,3.57,5.53,Trees (time),12,7.6778078,True,Random rows,2.1478078
+72,7,64.6,4.95,3.48,7.09,Trees (time),12,7.760379282,True,Random rows,0.6703792818
+83,8,70.5,4.53,3.53,6.59,Trees (time),12,7.820441134,True,Random rows,1.230441134
+87,8,70.5,4.53,12.1,3,Trees (time),12,4.129367375,True,Random rows,1.129367375
+93,9,86.4,3.1,2.02,6.33,Trees (time),12,7.925737384,True,Random rows,1.595737384
+103,10,58.2,5.5,1.02,6.41,Trees (time),12,7.226193986,True,Random rows,0.8161939857
+107,10,58.2,5.5,7.08,8.02,Trees (time),12,5.657721386,True,Random rows,-2.362278614
+122,12,60.5,5.3,0,0,Trees (time),12,0.4493224362,True,Random rows,0.4493224362
+132,12,60.5,5.3,24.15,1.17,Trees (time),12,1.368184305,True,Random rows,0.198184305
+15,2,72.4,4.4,1,8.31,Trees (all),12,7.988274009,True,Random rows,-0.3217259909
+21,2,72.4,4.4,12,3.01,Trees (all),12,3.956502807,True,Random rows,0.9465028066
+61,6,80,4,3.57,5.53,Trees (all),12,6.833421323,True,Random rows,1.303421323
+72,7,64.6,4.95,3.48,7.09,Trees (all),12,6.526147328,True,Random rows,-0.563852672
+83,8,70.5,4.53,3.53,6.59,Trees (all),12,7.113474444,True,Random rows,0.5234744444
+87,8,70.5,4.53,12.1,3,Trees (all),12,3.84294114,True,Random rows,0.84294114
+93,9,86.4,3.1,2.02,6.33,Trees (all),12,7.52139145,True,Random rows,1.19139145
+103,10,58.2,5.5,1.02,6.41,Trees (all),12,7.654989089,True,Random rows,1.244989089
+107,10,58.2,5.5,7.08,8.02,Trees (all),12,6.933933016,True,Random rows,-1.086066984
+122,12,60.5,5.3,0,0,Trees (all),12,0.579307797,True,Random rows,0.579307797
+132,12,60.5,5.3,24.15,1.17,Trees (all),12,1.488760895,True,Random rows,0.3187608947

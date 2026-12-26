@@ -1,0 +1,9 @@
+split,model,MAE,RMSE,bias,overlap
+New participant,Mean,2.419802,2.878212,-0.000000,0.000000
+New participant,Time spline,1.154468,1.469736,0.000702,0.000000
+New participant,Trees (time),1.236202,1.551804,0.011880,0.000000
+New participant,Trees (all),1.233613,1.672268,-0.021384,0.000000
+Random rows,Mean,2.428283,2.887551,-0.000000,1.000000
+Random rows,Time spline,1.131710,1.435520,-0.004189,1.000000
+Random rows,Trees (time),1.230143,1.540257,0.010957,1.000000
+Random rows,Trees (all),1.116127,1.490948,0.023424,1.000000
