@@ -68,3 +68,15 @@ docker compose run --rm pharma-etl
 - 59 subjects represented in the relational database
 - 8 automated tests passed locally
 - Cross-platform consistency verified for 3 curated CSV files
+
+## Pharmaceutical Lakehouse and Clinical Analytics
+
+Extended implementation using Databricks, PySpark, Delta Lake, Azure Storage emulation and Power BI.
+
+**876 records | 71 study subjects | 99.66% validation pass rate**
+
+![Clinical Analytics](docs/dashboard/Clinical_Data_Quality.png)
+
+[Explore the architecture, scientific validation and dashboards](docs/pharmaceutical-lakehouse.md)
+
+[Download Power BI report](powerbi/Pharmaceutical_Analytics_Dashboard.pbix)
