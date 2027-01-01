@@ -1,0 +1,23 @@
+﻿
+# Python environment
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Generated pharmaceutical outputs
+/data/processed/
+/data/curated/
+/docker_output/
+/logs/
+/reports/
+*.log
+
+# Local development files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

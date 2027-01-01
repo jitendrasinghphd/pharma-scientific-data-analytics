@@ -45,3 +45,26 @@ Download dashboard.html and open locally to filter the included snapshot. The ex
 ---
 
 [Jitendra Singh, PhD, MBA](https://github.com/jitendrasinghphd) · Portfolio analysis of published material.
+
+## Containerized Pharmaceutical ETL Pipeline
+
+This project includes automated pharmacokinetic data
+validation, clinical event classification, relational
+database development and reproducible Docker execution.
+
+**[Technical documentation, architecture and scientific results](docs/etl-architecture.md)**
+
+### Quick start
+
+```bash
+docker compose build
+docker compose run --rm pharma-etl
+```
+
+### Selected results
+
+- 132 Theophylline observations validated
+- 744 Phenobarbital clinical events processed
+- 59 subjects represented in the relational database
+- 8 automated tests passed locally
+- Cross-platform consistency verified for 3 curated CSV files

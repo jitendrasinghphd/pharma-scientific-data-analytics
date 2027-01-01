@@ -1,0 +1,62 @@
+name: Pharmaceutical ETL CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate Docker Compose
+        run: docker compose config --quiet
+
+      - name: Build pharmaceutical ETL image
+        run: docker compose build
+
+      - name: Verify input datasets
+        run: |
+          test -s data/raw/theophylline.csv
+          test -s data/raw/phenobarbital.csv
+
+      - name: Create output directories
+        run: |
+          mkdir -p docker_output/{processed,curated,reports,logs}
+
+      - name: Execute ETL and automated tests
+        run: docker compose run --rm pharma-etl
+
+      - name: Validate scientific outputs
+        run: |
+          python3 - <<'PY'
+          import csv
+          from pathlib import Path
+
+          expected = {
+              "curated/subjects.csv": 59,
+              "curated/dosing_events.csv": 589,
+              "curated/pk_measurements.csv": 155,
+              "reports/flagged_records.csv": 3,
+              "reports/review_queue_initial.csv": 3,
+              "reports/subject_pk_summary.csv": 59
+          }
+
+          for filename, count in expected.items():
+              path = Path("docker_output") / filename
+              with path.open(encoding="utf-8-sig", newline="") as f:
+                  actual = sum(1 for row in csv.DictReader(f))
+              if actual != count:
+                  raise ValueError(f"{filename}: {actual} != {count}")
+              print(f"PASS: {filename} - {actual} records")
+
+          print("All scientific output checks passed")
+          PY

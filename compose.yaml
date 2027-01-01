@@ -1,0 +1,18 @@
+services:
+  pharma-etl:
+    image: pharma-etl:v1
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+
+    volumes:
+      - ./data/raw:/app/data/raw:ro
+      - ./docker_output/processed:/app/data/processed
+      - ./docker_output/curated:/app/data/curated
+      - ./docker_output/reports:/app/reports
+      - ./docker_output/logs:/app/logs
+
+    environment:
+      PYTHONUNBUFFERED: "1"
+
+    restart: "no"
